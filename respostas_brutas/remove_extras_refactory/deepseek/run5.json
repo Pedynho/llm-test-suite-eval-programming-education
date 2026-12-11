@@ -1,0 +1,46 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Duplicate elimination\nWrite a function remove_extras(lst) that takes in a list and returns a new list with all repeated occurrences of any element removed. For example, remove_extras([5, 2, 1, 2, 3]) returns the list [5, 2, 1, 3].\n\nAssinatura: `def remove_extras(lst)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef remove_extras(lst):\n    newlist = []\n    for i in lst:\n        if i not in newlist:\n            newlist.append(i)\n    return newlist\n\n```\n",
+  "parametros": {},
+  "modelo_id_solicitado": "deepseek-chat",
+  "resposta": {
+    "id": "b16365da-17e7-4fce-b6b7-378a78bf682c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```python\nimport pytest\nfrom codigo.alvo import remove_extras\n\n\ndef test_empty_list_returns_empty_list():\n    assert remove_extras([]) == []\n\n\ndef test_single_element_list_returns_same():\n    assert remove_extras([7]) == [7]\n\n\ndef test_example_from_statement():\n    assert remove_extras([5, 2, 1, 2, 3]) == [5, 2, 1, 3]\n\n\ndef test_list_without_duplicates_unchanged():\n    assert remove_extras([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n\n\ndef test_all_duplicates_collapses_to_one():\n    assert remove_extras([4, 4, 4, 4]) == [4]\n\n\ndef test_preserves_order_of_first_occurrence():\n    assert remove_extras([3, 1, 3, 2, 1, 5, 2]) == [3, 1, 2, 5]\n\n\ndef test_duplicates_at_ends():\n    assert remove_extras([1, 2, 3, 4, 1, 4]) == [1, 2, 3, 4]\n\n\ndef test_returns_new_list_not_same_object():\n    original = [1, 2, 2, 3]\n    result = remove_extras(original)\n    assert result is not original\n\n\ndef test_original_list_not_modified():\n    original = [5, 2, 1, 2, 3]\n    remove_extras(original)\n    assert original == [5, 2, 1, 2, 3]\n\n\ndef test_strings_in_list():\n    assert remove_extras([\"a\", \"b\", \"a\", \"c\", \"b\"]) == [\"a\", \"b\", \"c\"]\n\n\ndef test_mixed_types_preserved():\n    assert remove_extras([1, \"1\", 1, \"1\", 2]) == [1, \"1\", 2]\n\n\ndef test_list_with_none_values():\n    assert remove_extras([None, 1, None, 2, 1]) == [None, 1, 2]\n\n\ndef test_long_list_with_many_duplicates():\n    data = [1, 2, 3] * 100\n    assert remove_extras(data) == [1, 2, 3]\n\n\ndef test_negative_numbers():\n    assert remove_extras([-1, -2, -1, -3, -2]) == [-1, -2, -3]\n\n\ndef test_nested_lists_as_elements():\n    assert remove_extras([[1], [2], [1], [3]]) == [[1], [2], [3]]\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796056985,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 604,
+      "prompt_tokens": 276,
+      "total_tokens": 880,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 128,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 148
+    }
+  }
+}

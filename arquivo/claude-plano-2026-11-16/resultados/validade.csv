@@ -1,0 +1,4 @@
+exercicio,modelo,execucao,executavel,passa_na_referencia,n_testes,n_assercoes,cobertura_linha,cobertura_ramo
+top_k_refactory,claude,run1,True,True,19,18,100.0,100.0
+top_k_refactory,claude,run2,True,True,20,23,100.0,100.0
+top_k_refactory,claude,run3,True,True,19,18,100.0,100.0

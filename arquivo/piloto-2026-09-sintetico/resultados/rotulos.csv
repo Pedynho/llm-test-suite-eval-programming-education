@@ -1,0 +1,15 @@
+exercicio,submissao,rotulo,testes_oficiais_falhos
+top_k,sub_01,correta,0
+top_k,sub_02,correta,0
+top_k,sub_03,correta,0
+top_k,sub_04,correta,0
+top_k,sub_05,correta,0
+top_k,sub_06,incorreta,1
+top_k,sub_07,incorreta,3
+top_k,sub_08,incorreta,2
+top_k,sub_09,incorreta,1
+top_k,sub_10,correta,0
+top_k,sub_11,incorreta,2
+top_k,sub_12,incorreta,3
+top_k,sub_13,incorreta,5
+top_k,sub_14,incorreta,1

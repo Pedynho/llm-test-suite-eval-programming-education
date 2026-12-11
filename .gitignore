@@ -1,0 +1,22 @@
+# Segredos
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+mutants/
+.mutmut-cache
+
+# Logs locais (contêm caminhos da máquina)
+*.log
+
+# Conjunto de dados original do Refactory: baixar da fonte (ver README)
+dados-externos/
+
+# Sistema
+.DS_Store
+Thumbs.db

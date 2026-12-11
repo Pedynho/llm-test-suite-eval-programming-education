@@ -1,0 +1,46 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "parametros": {},
+  "modelo_id_solicitado": "deepseek-chat",
+  "resposta": {
+    "id": "8074e0ed-7ace-4bb8-b6f7-9624b28a6a44",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```python\nimport random\nimport pytest\n\nfrom codigo.alvo import top_k\n\n\ndef test_top_k_returns_k_greatest_values_descending():\n    assert top_k([1, 2, 3, 4, 5], 3) == [5, 4, 3]\n\n\ndef test_top_k_k_equals_length_returns_sorted_descending():\n    assert top_k([4, 1, 3, 2], 4) == [4, 3, 2, 1]\n\n\ndef test_top_k_k_equals_one_returns_max():\n    assert top_k([10, 20, 30, 5], 1) == [30]\n\n\ndef test_top_k_with_duplicates():\n    assert top_k([5, 5, 3, 3, 1], 3) == [5, 5, 3]\n\n\ndef test_top_k_all_equal_values():\n    assert top_k([7, 7, 7, 7], 2) == [7, 7]\n\n\ndef test_top_k_negative_numbers():\n    assert top_k([-1, -5, -3, -2, -4], 3) == [-1, -2, -3]\n\n\ndef test_top_k_mixed_positive_and_negative():\n    assert top_k([-10, 0, 5, -3, 8], 2) == [8, 5]\n\n\ndef test_top_k_with_zero():\n    assert top_k([0, -1, 1], 3) == [1, 0, -1]\n\n\ndef test_top_k_returns_list():\n    result = top_k([3, 1, 2], 2)\n    assert isinstance(result, list)\n\n\ndef test_top_k_returns_exactly_k_elements():\n    assert len(top_k([9, 1, 8, 2, 7, 3], 4)) == 4\n\n\ndef test_top_k_single_element_list():\n    assert top_k([42], 1) == [42]\n\n\ndef test_top_k_does_not_reuse_same_element_twice():\n    result = top_k([3, 2, 1], 2)\n    assert result == [3, 2]\n    assert len(result) == 2\n\n\ndef test_top_k_large_random_list():\n    random.seed(1234)\n    data = [random.randint(-1000, 1000) for _ in range(200)]\n    k = 10\n    expected = sorted(data, reverse=True)[:k]\n    assert top_k(list(data), k) == expected\n\n\ndef test_top_k_random_list_various_k():\n    random.seed(42)\n    data = [random.randint(-50, 50) for _ in range(50)]\n    for k in range(1, 11):\n        expected = sorted(data, reverse=True)[:k]\n        assert top_k(list(data), k) == expected\n\n\ndef test_top_k_accepts_list_with_repeated_max():\n    assert top_k([4, 4, 4, 1, 2], 3) == [4, 4, 4]\n\n\ndef test_top_k_order_is_strictly_descending_with_distinct_values():\n    result = top_k([1, 3, 5, 7, 9, 2, 4, 6, 8, 10], 5)\n    assert result == [10, 9, 8, 7, 6]\n    for i in range(len(result) - 1):\n        assert result[i] >= result[i + 1]\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1794836361,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 768,
+      "prompt_tokens": 265,
+      "total_tokens": 1033,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 128,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 137
+    }
+  }
+}

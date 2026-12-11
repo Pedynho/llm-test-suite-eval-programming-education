@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sequential Search\n\nAssinatura: `def search(x, seq)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef search(x, seq):\n    for i in range(len(seq)):\n        if x <= seq[i]:\n            return i\n    return len(seq)\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZT153nnCXkVreSxXbBs",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQSkQcKEAgUGAI4AUIIdGhpbmtpbmcSDAcYhRcMTFFLDds5IxoMdI9iSY71bM0CDH6jIjCtls42t3VvJ5lIZUdT8braQlTPE6bQqvRDYkqFPxaLu0WHaZCz1aQReuJslgxOGmAqrgalG3XfhefgwzBd4BV5Nffd6r3M382d0IZWnPJShHLibYeb0mWSmPU51GVsMY/T9EtTZ6oWpqt4nZJdhyL7m6gz8ujYMCz8/6WBs2zTVaZohW0KMwlCZ68fVqOuE1rcpdUXlqjKHmaR1pPKpnh8jDeoXIFbXYGgcTWiN3PbmByS+bl4K2M78YvOoFt8DoHGeEX5x+gySn2oEbUZkLwaqFtw5VzhHNjADvUGJ5Ec31LHrHfq3Zv9EBKC//h2H86N4z/YTO2yWVFfhyjLXJvIyOalqUsp2+dQ8TYwcOfSrDAyGrGjy9MZAnkjZYQhW0vilg1GLqWq4rLpgYk2JtVxzIEXusGdfnIFPDeVR69epoOp2Swvf9rDpJzLcy50MpOyRWcm8lhym9LCsvlbjZE//pMYr7Fgex0JJEm/xELFe47/AAKUzm5wtBUW7On38l75yrRNd/RTpqWVCJGdaSV18XdoC+sLai3ejYTrkdhxK2ne2/OKxwVEM5R4yhumK9OgelFJYChbQoY3/RwYlS0othJkTM+Bxoz00s6bNZX6MZmDGPmfbfeubPlQy/vtbTIkfDNZJYAENMHFnmoN3rnzZ6JmwqtbgtyNXmQf/DJEaGKhmlkNupegZBRFfIf+h0zzriyct+1GFLg9V37NJDeFM8OIg3Xb7vkoH7VPDwGhzCsMkxntCLZ7d7oWH8mH7e3S51qhw+Dfqbq4nHA0lV6wmzruM4OUWHFMoEu6ZJQVSTisppbr9hrvfLLLKZr+DQUAKQEr6rQl1KZbeyoO+kMqImyfvb9xCFzEJ4kIAY/2bizXY4/gEz4JyRbh1599QUfCSnmnajCzE8XZFdDrnonDKK1RJYL/90kma1KgSpNM2Wum6CDA5N3TJboOGfQONYZfm5TD0VUA/P8oYTP3/pU0/OtbML4n5Fbm2OtMxVVkqTnRBSdc+G/CwkxaLAbYMgWOyunE+S3WP8z5IJButf3Gfv1TFtnGVFvSNoCcqJgH/9O6HuODnn63vgBLBo06kj7aL2eRTW3U88pH2lL+7nvyQgNqRccuC+sQwVeXk06pFPV+u4e+9lOQFDqGxu1INkUYGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport pytest\n\nfrom codigo.alvo import search\n\n\ndef test_search_empty_list_returns_zero():\n    assert search(5, []) == 0\n\n\ndef test_search_empty_tuple_returns_zero():\n    assert search(5, ()) == 0\n\n\ndef test_search_value_smaller_than_all_returns_zero():\n    assert search(-5, (1, 5, 10)) == 0\n\n\ndef test_search_value_larger_than_all_returns_length():\n    assert search(42, (-5, 1, 3, 5, 7, 10)) == 6\n\n\ndef test_search_value_in_middle_tuple():\n    assert search(4, (-5, 1, 3, 5, 7, 10)) == 3\n\n\ndef test_search_value_in_middle_list():\n    assert search(4, [-5, 1, 3, 5, 7, 10]) == 3\n\n\ndef test_search_value_equal_to_existing_element_returns_its_index():\n    assert search(5, (-5, 1, 3, 5, 7, 10)) == 3\n\n\ndef test_search_value_equal_to_first_element_returns_zero():\n    assert search(-5, (-5, 1, 3, 5, 7, 10)) == 0\n\n\ndef test_search_value_equal_to_last_element_returns_last_index():\n    assert search(10, (-5, 1, 3, 5, 7, 10)) == 5\n\n\ndef test_search_value_between_first_and_second():\n    assert search(-1, (-5, 1, 3, 5, 7, 10)) == 1\n\n\ndef test_search_value_between_last_two():\n    assert search(8, (-5, 1, 3, 5, 7, 10)) == 5\n\n\ndef test_search_with_duplicates_returns_first_occurrence():\n    assert search(3, [1, 3, 3, 3, 7]) == 1\n\n\ndef test_search_all_equal_elements():\n    assert search(2, [2, 2, 2, 2]) == 0\n\n\ndef test_search_single_element_smaller():\n    assert search(0, [1]) == 0\n\n\ndef test_search_single_element_equal():\n    assert search(1, [1]) == 0\n\n\ndef test_search_single_element_larger():\n    assert search(2, [1]) == 1\n\n\ndef test_search_with_floats():\n    assert search(2.5, [1.0, 2.0, 3.0, 4.0]) == 2\n\n\ndef test_search_with_negative_numbers():\n    assert search(-3, [-10, -7, -4, -2, 0]) == 3\n\n\ndef test_search_returns_int():\n    resultado = search(4, (1, 2, 3, 5))\n    assert isinstance(resultado, int)\n    assert resultado == 3\n\n\ndef test_search_does_not_modify_list():\n    seq = [1, 3, 5, 7]\n    copia = list(seq)\n    search(4, seq)\n    assert seq == copia\n\n\n@pytest.mark.parametrize(\n    \"x, seq, esperado\",\n    [\n        (0, [1, 2, 3], 0),\n        (1, [1, 2, 3], 0),\n        (2, [1, 2, 3], 1),\n        (3, [1, 2, 3], 2),\n        (4, [1, 2, 3], 3),\n        (6, (1, 3, 5, 7, 9), 3),\n        (100, list(range(0, 200, 2)), 50),\n        (101, list(range(0, 200, 2)), 51),\n    ],\n)\ndef test_search_parametrized_cases(x, seq, esperado):\n    assert search(x, seq) == esperado\n\n\ndef test_search_matches_bisect_left_on_many_cases():\n    import bisect\n    seq = [-8, -3, 0, 0, 2, 5, 5, 9, 14]\n    for x in range(-12, 18):\n        assert search(x, seq) == bisect.bisect_left(seq, x)\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 321,
+      "output_tokens": 1347,
+      "output_tokens_details": {
+        "thinking_tokens": 110
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

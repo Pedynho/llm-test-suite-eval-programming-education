@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Duplicate elimination\nWrite a function remove_extras(lst) that takes in a list and returns a new list with all repeated occurrences of any element removed. For example, remove_extras([5, 2, 1, 2, 3]) returns the list [5, 2, 1, 3].\n\nAssinatura: `def remove_extras(lst)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef remove_extras(lst):\n    newlist = []\n    for i in lst:\n        if i not in newlist:\n            newlist.append(i)\n    return newlist\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZSsSySMpfF7tTqHH19q",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQS0QsKEAgUGAI4AUIIdGhpbmtpbmcSDAMigYfpZrW7ey2RoBoM+p8b5lwu2iXAcWGUIjD/2HxfZC8gWE2J7HBN0jJ9yMZLRX/ffYIFH0jmiZWjPh/5UrtUcnkE7IWj71QexlIq7gr/Ai7EEmAzP+rbBPFSLeKKtQVpqgp5CuWDXnqoVuhkE2d0hnyNlDczs/vmiCNcE6iLvLzLOT5EKUGMM/ezIuS7zUd09dZdeFmFk/zgnG/BzFk6i8FaewZueP3+cBZHv7woLLC7cCB36qLIg3oZOQCtDUux+QL7gjMlppi9HHseTtuB175W3Qpo/G3VMWMAoJdHfRLmBVoh0WEjQZapvoujtDEPoFjafFMG9onP19ZZZaoBUhQ0JXNNGcMKVUDj29L4BfkujD/L2UTUARuKDy4atmKyJbCfXDyRS8/5yvsojKeqCllSkXXV36pfzKD8WAfogIOFtLovNJW3aAPgwhFTGehhEpfwXH6WEVps0E0IhcqMP4GnC6ZXoam2fgW93fO6k6Tc5XbyU/cKp2gkaJ2VgHb6SBalZ/RoGI1+0bxzlDoHoXZEzpIdDYN5WfxM3mjkt4l9mDAxXiEtny5HcZ/62eMRTSDMgJnKjZRDAw99Ka61XUHc7+6cDigwT9SrBZPbPpMKCLFLeneBKSeeK+bS4i28lsKH5i9kI0DHP1HoK7/3m58gJRZpGDlg7k+tWiV5SxLOgTQzuo3Gcc8gyIMGzlA4yT3DFyi2ktDm4E0DX61PjSMH/6wojjApj2SgCY14kB9Zn/x5NH1lWzE6KGIcwz0lvZHaRG3sAVKp9urhBsE4mBN6Lod6+V4uHsptpA1C9lkpOG+w1Alz3frt04uO/7ji/YXE++VzokKPWmsiEGW17WRRkhx3uAgmKabqKMoHtgmgWo5zvpo1JuLmvTjs45dtbws+cAsFvAbkenN2D51VYwJUKwbtKyNxclPa+DCE1GIJ3EgcpXgZxX1Qakg/CqHf9lwbWTH9iQRJbZ+cD+n54E397CrfxyFS5pk1KrieWKvrb+XqtPBQ08CBD63mX18FP8hCRzLOCH8GwqwRAzwSYHSkJ4/fG5KIYYDr5UWXepyyPVv05mpSlDeRdQEbhTCxiydKvrz7/Q2uBmKaHJ3Z1d9P8s+D5l7o0AP3Y4l590zwaAUr9D1LyIs07fXay7s2mro1npvCHT5hYZW2z3Z2rZxPwj07gAablOS2K3ZXNWtyxCA8uAA3oRii0gyWE7fsqLLN8kxzgriSwBCe+cxWusa6i6ZkfdBdhZXgAUBwW5iHOFlWn0a09KS2HcXH1IGAs5IoTORhDazIm1Wbc/mhfnT/IWGpwzEgJNd7/dmsUfbSCrAlJLEuFqwstH31kCZjwFB1hvQgk6BuioT2ruEr2BIDlXem+7SN2kdVPRQqMfetpnvDhuCsRelfAreJdHRbMMiF2Pw73qQ9fUQ93VyJ9op92jWcGOYSYHeaXkIJkvwm2Y3Vag3KEQqZg3qpU+ZBMmAMoh07PZ2pWBZwBibXIaPwQynv+BBLrafRCTUIQnl7ABUJ3Ui1TfjPFGPgJtDCkz09WEAUNH+mpt3pDpXYo+nNhwoZhKlyuvkX0CvAlZJ1T1/BShFMh38dOlZ/HaQpsOKpIcdBOY2/d9ZdLPJXXK7xgW/I7D+0gCDOSTTK0u+113ucVHhVFHooOk3ai7XEKHkqNeJCK8AmzpQ2sedZt0U86qMUaAoU1GIBkiVTWpiyMtVb8/Nqoa1bMErDv/+Yj+Cl+Q98+ZlVsDa0tzjC+RA5Q180QiEr6wlnVym9S8VLB0phm4MqY986iSipwyIOa7k8JpgAxEqeOkIlFAj4tVS26Ac9LnyQil1A4E+UfryfpeJ7rh2wHS79XpKUFinh/sCQ48DLe5GLLLH995Prp+HUSziFNHgrPz6/GA07TvUAjtg/VyjTQNitCq5ejdjLVzG5YDShivh2jWQrMiiAwOG1HnQNTciDqxPmGAE=",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport copy\n\nimport pytest\n\nfrom codigo.alvo import remove_extras\n\n\ndef test_exemplo_do_enunciado():\n    assert remove_extras([5, 2, 1, 2, 3]) == [5, 2, 1, 3]\n\n\ndef test_lista_vazia_retorna_lista_vazia():\n    assert remove_extras([]) == []\n\n\ndef test_lista_com_um_elemento():\n    assert remove_extras([7]) == [7]\n\n\ndef test_lista_sem_repeticoes_permanece_igual():\n    assert remove_extras([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n\n\ndef test_todos_elementos_iguais():\n    assert remove_extras([4, 4, 4, 4]) == [4]\n\n\ndef test_preserva_ordem_da_primeira_ocorrencia():\n    assert remove_extras([3, 1, 3, 2, 1, 2]) == [3, 1, 2]\n\n\ndef test_repeticoes_consecutivas():\n    assert remove_extras([1, 1, 2, 2, 3, 3]) == [1, 2, 3]\n\n\ndef test_repeticoes_nao_consecutivas():\n    assert remove_extras([1, 2, 3, 1, 2, 3]) == [1, 2, 3]\n\n\ndef test_ordem_decrescente_nao_e_ordenada():\n    assert remove_extras([9, 8, 7, 9, 8, 7]) == [9, 8, 7]\n\n\ndef test_nao_ordena_o_resultado():\n    assert remove_extras([10, 2, 30, 2, 1]) == [10, 2, 30, 1]\n\n\ndef test_numeros_negativos_e_zero():\n    assert remove_extras([0, -1, 0, -1, -2, 0]) == [0, -1, -2]\n\n\ndef test_numeros_float():\n    assert remove_extras([1.5, 2.5, 1.5, 3.0]) == [1.5, 2.5, 3.0]\n\n\ndef test_strings():\n    assert remove_extras([\"a\", \"b\", \"a\", \"c\", \"b\"]) == [\"a\", \"b\", \"c\"]\n\n\ndef test_strings_diferenciam_maiusculas_minusculas():\n    assert remove_extras([\"a\", \"A\", \"a\", \"A\"]) == [\"a\", \"A\"]\n\n\ndef test_tipos_mistos_distintos():\n    assert remove_extras([1, \"1\", 1, \"1\", None, None]) == [1, \"1\", None]\n\n\ndef test_elementos_none():\n    assert remove_extras([None, None, None]) == [None]\n\n\ndef test_tuplas_como_elementos():\n    assert remove_extras([(1, 2), (2, 1), (1, 2)]) == [(1, 2), (2, 1)]\n\n\ndef test_elementos_nao_hashable_listas():\n    assert remove_extras([[1, 2], [3], [1, 2], [3], []]) == [[1, 2], [3], []]\n\n\ndef test_ultimo_elemento_repetido_do_primeiro():\n    assert remove_extras([1, 2, 3, 4, 1]) == [1, 2, 3, 4]\n\n\ndef test_retorna_uma_lista():\n    resultado = remove_extras([1, 2, 2])\n    assert isinstance(resultado, list)\n\n\ndef test_nao_modifica_lista_original():\n    original = [5, 2, 1, 2, 3]\n    copia = copy.deepcopy(original)\n    remove_extras(original)\n    assert original == copia\n\n\ndef test_retorna_nova_lista_mesmo_sem_repeticoes():\n    original = [1, 2, 3]\n    resultado = remove_extras(original)\n    assert resultado == [1, 2, 3]\n    assert resultado is not original\n\n\ndef test_retorna_nova_lista_para_lista_vazia():\n    original = []\n    resultado = remove_extras(original)\n    assert resultado == []\n    assert resultado is not original\n\n\ndef test_lista_grande():\n    entrada = list(range(100)) * 3\n    assert remove_extras(entrada) == list(range(100))\n\n\n@pytest.mark.parametrize(\n    \"entrada, esperado\",\n    [\n        ([2, 2], [2]),\n        ([1, 2, 1], [1, 2]),\n        ([3, 3, 2, 2, 1, 1], [3, 2, 1]),\n        ([\"x\", \"y\", \"z\", \"x\"], [\"x\", \"y\", \"z\"]),\n        ([True, False, True, False], [True, False]),\n    ],\n)\ndef test_casos_parametrizados(entrada, esperado):\n    assert remove_extras(entrada) == esperado\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 412,
+      "output_tokens": 1813,
+      "output_tokens_details": {
+        "thinking_tokens": 296
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

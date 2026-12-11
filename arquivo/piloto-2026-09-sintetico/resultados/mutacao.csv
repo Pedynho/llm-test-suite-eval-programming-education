@@ -1,0 +1,7 @@
+exercicio,modelo,execucao,mutantes_total,mutantes_sobreviventes,mutation_score
+top_k,claude,run1,8,2,75.0
+top_k,claude,run2,8,2,75.0
+top_k,claude,run3,8,1,87.5
+top_k,deepseek,run1,8,2,75.0
+top_k,deepseek,run2,8,1,87.5
+top_k,deepseek,run3,8,1,87.5

@@ -1,0 +1,43 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sorting Tuples\nCan we sort items other than integers? For this question, you will be sorting tuples! We represent a person using a tuple (<gender>, <age>). Given a list of people, write a function sort_age that sorts the people and return a list in an order such that the older people are at the front of the list. An example of the list of people is [(\"M\", 23), (\"F\", 19), (\"M\", 30)]. The sorted list would look like [(\"M\", 30), (\"M\", 23), (\"F\", 19)]. You may assume that no two members in the list of people are of the same age.\n\nAssinatura: `def sort_age(lst)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef sort_age(lst):\n    for i in range(0, len(lst)-1):\n        for j in range(i+1, len(lst)):\n            if lst[i][1] < lst[j][1]:\n                tmp = lst[i]\n                lst[i] = lst[j]\n                lst[j] = tmp\n    return lst\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZTJ3YEWR4mX5PrEeLVS",
+    "container": null,
+    "content": [
+      {
+        "text": "```python\nimport pytest\nfrom codigo.alvo import sort_age\n\n\ndef test_exemplo_do_enunciado():\n    entrada = [(\"M\", 23), (\"F\", 19), (\"M\", 30)]\n    assert sort_age(entrada) == [(\"M\", 30), (\"M\", 23), (\"F\", 19)]\n\n\ndef test_lista_vazia_retorna_lista_vazia():\n    assert sort_age([]) == []\n\n\ndef test_lista_com_um_elemento():\n    assert sort_age([(\"F\", 42)]) == [(\"F\", 42)]\n\n\ndef test_dois_elementos_ja_ordenados():\n    assert sort_age([(\"M\", 50), (\"F\", 20)]) == [(\"M\", 50), (\"F\", 20)]\n\n\ndef test_dois_elementos_fora_de_ordem():\n    assert sort_age([(\"F\", 20), (\"M\", 50)]) == [(\"M\", 50), (\"F\", 20)]\n\n\ndef test_lista_ja_ordenada_decrescente_permanece_igual():\n    entrada = [(\"M\", 90), (\"F\", 70), (\"M\", 50), (\"F\", 30), (\"M\", 10)]\n    assert sort_age(entrada) == [(\"M\", 90), (\"F\", 70), (\"M\", 50), (\"F\", 30), (\"M\", 10)]\n\n\ndef test_lista_em_ordem_crescente_e_invertida():\n    entrada = [(\"F\", 1), (\"M\", 2), (\"F\", 3), (\"M\", 4), (\"F\", 5)]\n    assert sort_age(entrada) == [(\"F\", 5), (\"M\", 4), (\"F\", 3), (\"M\", 2), (\"F\", 1)]\n\n\ndef test_lista_embaralhada_maior():\n    entrada = [(\"M\", 33), (\"F\", 12), (\"F\", 87), (\"M\", 45), (\"F\", 5), (\"M\", 61), (\"F\", 29)]\n    esperado = [(\"F\", 87), (\"M\", 61), (\"M\", 45), (\"M\", 33), (\"F\", 29), (\"F\", 12), (\"F\", 5)]\n    assert sort_age(entrada) == esperado\n\n\ndef test_ordena_por_idade_e_nao_por_genero():\n    entrada = [(\"A\", 10), (\"Z\", 5), (\"M\", 20), (\"F\", 15)]\n    assert sort_age(entrada) == [(\"M\", 20), (\"F\", 15), (\"A\", 10), (\"Z\", 5)]\n\n\ndef test_todos_do_mesmo_genero():\n    entrada = [(\"F\", 25), (\"F\", 40), (\"F\", 18), (\"F\", 33)]\n    assert sort_age(entrada) == [(\"F\", 40), (\"F\", 33), (\"F\", 25), (\"F\", 18)]\n\n\ndef test_genero_e_idade_permanecem_associados():\n    entrada = [(\"F\", 30), (\"M\", 60), (\"F\", 45)]\n    resultado = sort_age(entrada)\n    assert (\"M\", 60) in resultado\n    assert (\"F\", 45) in resultado\n    assert (\"F\", 30) in resultado\n    assert resultado == [(\"M\", 60), (\"F\", 45), (\"F\", 30)]\n\n\ndef test_idade_zero_e_idades_grandes():\n    entrada = [(\"M\", 0), (\"F\", 100), (\"M\", 1), (\"F\", 99)]\n    assert sort_age(entrada) == [(\"F\", 100), (\"F\", 99), (\"M\", 1), (\"M\", 0)]\n\n\ndef test_retorna_uma_lista():\n    resultado = sort_age([(\"M\", 23), (\"F\", 19), (\"M\", 30)])\n    assert isinstance(resultado, list)\n\n\ndef test_elementos_retornados_sao_tuplas():\n    resultado = sort_age([(\"M\", 23), (\"F\", 19), (\"M\", 30)])\n    assert all(isinstance(p, tuple) for p in resultado)\n\n\ndef test_tamanho_preservado():\n    entrada = [(\"M\", 23), (\"F\", 19), (\"M\", 30), (\"F\", 55), (\"M\", 8)]\n    resultado = sort_age(list(entrada))\n    assert len(resultado) == 5\n\n\ndef test_mesmos_elementos_preservados():\n    entrada = [(\"M\", 23), (\"F\", 19), (\"M\", 30), (\"F\", 55), (\"M\", 8)]\n    resultado = sort_age(list(entrada))\n    assert sorted(resultado) == sorted(entrada)\n\n\ndef test_maior_idade_no_inicio_e_menor_no_fim():\n    entrada = [(\"F\", 44), (\"M\", 3), (\"F\", 77), (\"M\", 21)]\n    resultado = sort_age(entrada)\n    assert resultado[0] == (\"F\", 77)\n    assert resultado[-1] == (\"M\", 3)\n\n\ndef test_resultado_estritamente_decrescente_em_idade():\n    entrada = [(\"M\", 13), (\"F\", 72), (\"M\", 38), (\"F\", 9), (\"M\", 54), (\"F\", 27), (\"M\", 66)]\n    resultado = sort_age(entrada)\n    idades = [p[1] for p in resultado]\n    assert all(idades[i] > idades[i + 1] for i in range(len(idades) - 1))\n\n\ndef test_lista_grande_comparada_com_sorted():\n    entrada = [(\"M\" if i % 2 == 0 else \"F\", (i * 37) % 101) for i in range(101)]\n    esperado = sorted(entrada, key=lambda p: p[1], reverse=True)\n    assert sort_age(list(entrada)) == esperado\n\n\ndef test_maior_idade_no_meio_da_lista():\n    entrada = [(\"M\", 10), (\"F\", 20), (\"M\", 99), (\"F\", 15), (\"M\", 5)]\n    assert sort_age(entrada) == [(\"M\", 99), (\"F\", 20), (\"F\", 15), (\"M\", 10), (\"M\", 5)]\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 548,
+      "output_tokens": 1914,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

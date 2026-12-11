@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sequential Search\n\nAssinatura: `def search(x, seq)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef search(x, seq):\n    for i in range(len(seq)):\n        if x <= seq[i]:\n            return i\n    return len(seq)\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZSwoLuJps54GudYVWmg",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQSuwkKEAgUGAI4AUIIdGhpbmtpbmcSDI6oa+cu20Gy/Yj+whoMlz4ExBUfQkO/z5dKIjC/Bk5vB6UOMNHMCg+CLNOhNv5M1azyZp1uc3O0T+Dz24Jbi9wFeEw/vZ+WqSzHX98q2AhSDtJMLahcUmovKeqzAROcCFyoSGh0OXYpZ9X3nCAF0h+gN1f2tlaHc/VCO1jjo5HZbx6eYCCi3mnTyaUfqAB4DnGmCbFtTb0kSgVmvAqO4BhWBBXLEhq2PLczKLPZbp6VfjZMCwJjk9tB9Ke/xDjo3wbaIzb0/Mf9/sK7EhUy6bjuiMd/cXlAKXwKirdLyxJlPlOElbrefhjRh6npTRQfczv8X1gPR8z/X9D2Q/g8snMMFjtWekSehe4mojy6yQ+VpD60eE1n9bun105sXVyxjTrGakHXHzcoCBjlGP4IuYZ3wiix+2kwXA28u1hhOLXH+0JkqsrTt+rtCLAaPWPW7M5snCkwlsjKJsIFbvHf8GCXKvlR3qLFIbnZNPlixY8ZEwFvVgrcAlvc+jwHva4JcGWZ1SPdnHwWJrPphVXMLHYkv/GzdXJ+FzfstlWqfcbur0L2BU8pycmKIkcSW/tu/mvjCqe30R5FU+W48CtF4UlLZUbFbJHsdOwxpb12VtE5vMyce4X3e+nDZd5pa5fdrqY9uLKNfTM7NMrKJqNZ5OJSxk8EMtuKDDbsUDDd8gTfaJMKqySkgd4C0PknChQMzBMrnvGeJMDJUsWo+5ftp50pl67T9YIC9yC10ipOFP40fVtwYienj7qUukRqC/v2EPHe5ahfSM9tWBiIdRtVG1PGonWabJojQwzh2/PSWFwMAi5fZpye8COERhLKqPvGlbqh+0DJl+lDnzLoGg1tNhb75cShDF0cpvRoh6b5SG22hNBokQ+Xn+IzglAK3oOI0S0IHhoegM1KVg6Z/B0K7yxaIAviLtasMorPxUaioP34AhdzKxqVY6OJGb5j43TLAV3Jp1WCfsoM3uBUiNHiHva74kf7opFT9QP0289I4CuNC+2T4s3uIS720DvShhCFGee0FjN6zTFExajRO3AoVOrT/ws7U6+urk0NbQdQgNz5KToB9QKnl5dsDQqhFxuxJLJxIRVARzcx6wFZgE11zLDgD0lNd8qE+MTfewkaTpUYOkHSrui+7IjcLh9XNwMeXiaiZL2CHCeh+gNsqEKO0JLl7AgsHXMR7aFybs2doDtPdPAObxKsImA/v4WucfEIvIi6YzUVhbSOgTmTQpQFmeh9dEt4XiyMPDN1QbpJl7NXFnKl8r+aiydFvq92hRaQljXMJy9LSM6EAcRlZCSeHNehhIvjfbngUfQ0hNljawWjc/5U2QuHBYCW0XVriVZxZPBKbLnRhxgHQ4c31P5U6WOVEMqUAfPeeZX8J6JxmX4/AZUj1FQd4YD9ctOdASwpoip7e24u3wkQoT6M9NsQBEYV176qsnEa1e9skcD1CLSeUyZzeKG/yatKm60DEkMfheddIX1438BcMNTnpVbkaLaachrgd0Imosj27BYjZUT5ZIh0ApvambF0q9npVfCaAGYJiymAax7BqrowV+tjqUHq8QWKJgW4CvQQksDRBgT0Hctzit4DexgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport pytest\nfrom codigo.alvo import search\n\n\ndef test_valor_maior_que_todos_retorna_tamanho_da_tupla():\n    assert search(42, (-5, 1, 3, 5, 7, 10)) == 6\n\n\ndef test_valor_menor_que_todos_retorna_zero():\n    assert search(-5, (1, 5, 10)) == 0\n\n\ndef test_valor_entre_primeiro_e_segundo_elemento():\n    assert search(3, (1, 5, 10)) == 1\n\n\ndef test_valor_igual_a_elemento_retorna_indice_do_elemento():\n    assert search(5, (1, 5, 10)) == 1\n\n\ndef test_valor_entre_segundo_e_terceiro_elemento():\n    assert search(7, [1, 5, 10]) == 2\n\n\ndef test_valor_igual_ao_ultimo_elemento():\n    assert search(10, [1, 5, 10]) == 2\n\n\ndef test_valor_igual_ao_primeiro_elemento():\n    assert search(1, (1, 5, 10)) == 0\n\n\ndef test_sequencia_vazia_tupla_retorna_zero():\n    assert search(5, ()) == 0\n\n\ndef test_sequencia_vazia_lista_retorna_zero():\n    assert search(5, []) == 0\n\n\ndef test_sequencia_unitaria_valor_menor():\n    assert search(3, (5,)) == 0\n\n\ndef test_sequencia_unitaria_valor_igual():\n    assert search(5, (5,)) == 0\n\n\ndef test_sequencia_unitaria_valor_maior():\n    assert search(7, (5,)) == 1\n\n\ndef test_duplicatas_retorna_primeira_ocorrencia():\n    assert search(3, (1, 3, 3, 3, 5)) == 1\n\n\ndef test_duplicatas_valor_entre_grupos():\n    assert search(4, (1, 3, 3, 3, 5, 5)) == 4\n\n\ndef test_numeros_negativos():\n    assert search(-3, [-10, -7, -4, -2, 0]) == 3\n\n\ndef test_numeros_float():\n    assert search(2.5, (1.0, 2.0, 3.0, 4.0)) == 2\n\n\ndef test_funciona_com_lista_e_tupla_igualmente():\n    seq = [-5, 1, 3, 5, 7, 10]\n    for x in range(-7, 13):\n        assert search(x, seq) == search(x, tuple(seq))\n\n\n@pytest.mark.parametrize(\n    \"x, seq, esperado\",\n    [\n        (-100, (-5, 1, 3, 5, 7, 10), 0),\n        (-5, (-5, 1, 3, 5, 7, 10), 0),\n        (0, (-5, 1, 3, 5, 7, 10), 1),\n        (2, (-5, 1, 3, 5, 7, 10), 2),\n        (4, (-5, 1, 3, 5, 7, 10), 3),\n        (6, (-5, 1, 3, 5, 7, 10), 4),\n        (8, (-5, 1, 3, 5, 7, 10), 5),\n        (10, (-5, 1, 3, 5, 7, 10), 5),\n        (11, (-5, 1, 3, 5, 7, 10), 6),\n    ],\n)\ndef test_varias_posicoes_de_insercao(x, seq, esperado):\n    assert search(x, seq) == esperado\n\n\ndef test_sequencia_de_strings():\n    assert search(\"c\", [\"a\", \"b\", \"d\", \"e\"]) == 2\n\n\ndef test_nao_modifica_a_lista_original():\n    seq = [1, 3, 5, 7]\n    copia = list(seq)\n    search(4, seq)\n    assert seq == copia\n\n\ndef test_retorna_inteiro():\n    resultado = search(4, (1, 3, 5))\n    assert isinstance(resultado, int)\n\n\ndef test_sequencia_grande():\n    seq = list(range(0, 2000, 2))\n    assert search(999, seq) == 500\n    assert search(1000, seq) == 500\n    assert search(5000, seq) == 1000\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 321,
+      "output_tokens": 1664,
+      "output_tokens_details": {
+        "thinking_tokens": 309
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+exercicio,modelo,execucao,incorretas,incorretas_detectadas,taxa_deteccao,corretas,corretas_reprovadas,taxa_falso_alarme
+top_k,claude,run1,8,7,87.5,6,0,0.0
+top_k,claude,run2,8,6,75.0,6,0,0.0
+top_k,claude,run3,8,3,37.5,6,0,0.0
+top_k,deepseek,run1,8,5,62.5,6,0,0.0
+top_k,deepseek,run2,8,4,50.0,6,0,0.0
+top_k,deepseek,run3,8,6,75.0,6,0,0.0

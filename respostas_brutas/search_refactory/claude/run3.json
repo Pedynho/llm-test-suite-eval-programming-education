@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sequential Search\n\nAssinatura: `def search(x, seq)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef search(x, seq):\n    for i in range(len(seq)):\n        if x <= seq[i]:\n            return i\n    return len(seq)\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZSxqmmkhrtfeFEF1Wis",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQS7QgKEAgUGAI4AUIIdGhpbmtpbmcSDEI0EiiE6pvsI8LwuRoMltRJGagr933dhcA0IjBlC0eUmlUSBoHKzIvEut93df4lR/Zo2ROXtbWuWmnlVT7FLFrM0f26S201LEjEKdYqighrHKqZzci09W/PA+O1c5ozEmRkDLmair37iF6T3jpl3q6TtJmtkYU0XiCvH0gYbFuN2BfggX364M0Mvf7Zy5G6r3pts4wu+FqR66hsQYpOd/gAmJOmrpOFeEHcPNR5YT8F/eTwUD7Fr6o6bxpFXrMANT+8RYQXKcvl2efodfCLSjk72N6VSYsUoKwloDOnKBq2wUthhdGZG7+afqd04atcLBcgP0eierq43LCgR2XH3wJaJqojW0XDUjkc9cDmkSElP8vF3BSarkFftGwtxdSdvwt1jP0jm9UjDEA6IPWcIn7748wJJvreXKwIVTM7rmIjQwzGPYf6x2jzLeGS0uVX9owHGImrkeS6eBDuBgciZ4G9PJzdXHQeD0xieCoesI4ZJ2AEBEy6yoR9UiMyDg2Evw7Jv1sfpFEY+IHx5yVS8C88Ap0ux5rF8tcEqXgFJDALydjxHlgwtLALL1WCAx2LJlH7nphyzYpKHqNuI5Lca16eGVu9kW2YKMPb/i5eBMXXICGMCtp9hn7zd7dKrAI8uwL0Gv5IhdrYVpoT+Acbc/mmuC1Nfqr6abv8I/Pd4PAX1LjQPRHri1ZHI3NsRGFVNFf45nI918rPsrdveG9Slhj0X5Kuu00SXvT9zVPOZU6BvC5vXQwcfVn/pSXbvfAF2PjXlsr5Hn2meNYnfUCiTyJqpuD3XoHbnmidL+/4UDei1euT/jjQm6fH/QsNEPEreVqIUdtYcFDDacXVeMLBe7pYF4ouK1AW0M3FDxbGvjQA/UoegQ1uQWirSMrbUBL6OcoW7nTfnz2rvVm6cPZNFaaV1WUr6vuZT/i8jZ9wvECSp3EXiXnGXzcLffUwsMXRDgzxywggjF7ZKgSrAzKk28WjCCExCMUBrzba0QI5fycBP2pg4EFLutlBwxqCvWY+fcdP1COYSwtexhChxOMlrvcBd1QIhMpKkzcQL2bdUvfOY4aWtzdQRFqM8gkWYYMplnIv7Mct/YhBVKMDIWg8vH/7BD6Uw6gOpiki7mwgiNcpM9+ZDSi2bxoSZPF5COBUNQA7zoTrhShZUNjEnZDGO4MP1nMKYd9ATgkkR9YZH/TPiDRQWNHrfbIS6P7Rt4gV8s+LjX450gCw2da4bYi+JW7Gx654ISu/slxaK++3YAugPqpTVxFo4Vi+4EYdiXf4v+g81VHIBg/NVMxE/zSBheqSz74vup29ls6fL1p2MKhD2E+2EFuSX4oippSy0CQWJInlrS8eRKfGsKELwe0AWEyQhaHxEUnld62J9L3nUK9ZPNP7xxmjJIEMTkKcs9+arr2N8e13bUfC6wPEnhN/pqkVuGKIKDsa5bBhF3acQovHZJHw2LcIJfLOFhDJ8bAuYNS6ysrH3SBG4hgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport pytest\nfrom codigo.alvo import search\n\n\ndef test_x_menor_que_todos_retorna_zero():\n    assert search(-5, (1, 5, 10)) == 0\n\n\ndef test_x_entre_primeiro_e_segundo_elemento():\n    assert search(3, (1, 5, 10)) == 1\n\n\ndef test_x_entre_segundo_e_terceiro_elemento():\n    assert search(7, (1, 5, 10)) == 2\n\n\ndef test_x_maior_que_todos_retorna_tamanho():\n    assert search(15, (1, 5, 10)) == 3\n\n\ndef test_x_igual_ao_primeiro_elemento():\n    assert search(1, (1, 5, 10)) == 0\n\n\ndef test_x_igual_a_elemento_do_meio():\n    assert search(5, (1, 5, 10)) == 1\n\n\ndef test_x_igual_ao_ultimo_elemento():\n    assert search(10, (1, 5, 10)) == 2\n\n\ndef test_tupla_vazia_retorna_zero():\n    assert search(42, ()) == 0\n\n\ndef test_lista_vazia_retorna_zero():\n    assert search(42, []) == 0\n\n\ndef test_funciona_com_lista():\n    assert search(4, [1, 2, 3, 5, 8]) == 3\n\n\ndef test_lista_com_um_elemento_x_menor():\n    assert search(0, [1]) == 0\n\n\ndef test_lista_com_um_elemento_x_igual():\n    assert search(1, [1]) == 0\n\n\ndef test_lista_com_um_elemento_x_maior():\n    assert search(2, [1]) == 1\n\n\ndef test_duplicatas_retorna_primeira_ocorrencia():\n    assert search(5, [1, 5, 5, 5, 7]) == 1\n\n\ndef test_duplicatas_x_entre_valores():\n    assert search(6, [1, 5, 5, 5, 7]) == 4\n\n\ndef test_numeros_negativos():\n    assert search(-3, [-10, -5, -1, 0, 4]) == 2\n\n\ndef test_numeros_float():\n    assert search(2.5, (1.0, 2.0, 3.0, 4.0)) == 2\n\n\ndef test_float_igual_a_elemento():\n    assert search(2.0, (1.0, 2.0, 3.0)) == 1\n\n\ndef test_sequencia_grande_x_no_final():\n    seq = list(range(0, 1000, 2))\n    assert search(999, seq) == 500\n\n\ndef test_sequencia_grande_x_no_meio():\n    seq = list(range(0, 1000, 2))\n    assert search(501, seq) == 251\n\n\ndef test_sequencia_grande_x_par_existente():\n    seq = list(range(0, 1000, 2))\n    assert search(500, seq) == 250\n\n\ndef test_strings_ordenadas():\n    assert search(\"c\", [\"a\", \"b\", \"d\", \"e\"]) == 2\n\n\ndef test_strings_igual_a_elemento():\n    assert search(\"b\", (\"a\", \"b\", \"c\")) == 1\n\n\ndef test_retorna_inteiro():\n    resultado = search(3, (1, 5, 10))\n    assert isinstance(resultado, int)\n\n\ndef test_nao_modifica_lista_original():\n    seq = [1, 3, 5, 7]\n    copia = list(seq)\n    search(4, seq)\n    assert seq == copia\n\n\n@pytest.mark.parametrize(\n    \"x, seq, esperado\",\n    [\n        (-100, (-7, 1, 5, 7, 11), 0),\n        (0, (-7, 1, 5, 7, 11), 1),\n        (6, (-7, 1, 5, 7, 11), 3),\n        (11, (-7, 1, 5, 7, 11), 4),\n        (12, (-7, 1, 5, 7, 11), 5),\n        (-7, (-7, 1, 5, 7, 11), 0),\n        (100, [], 0),\n    ],\n)\ndef test_casos_parametrizados(x, seq, esperado):\n    assert search(x, seq) == esperado\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 321,
+      "output_tokens": 1572,
+      "output_tokens_details": {
+        "thinking_tokens": 248
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

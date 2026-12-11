@@ -1,0 +1,19 @@
+Voce recebera o enunciado de um exercicio de programacao introdutoria em Python
+e a solucao de referencia do professor.
+
+Gere uma suite de testes unitarios em pytest capaz de avaliar automaticamente
+submissoes de estudantes para esse exercicio.
+
+Regras obrigatorias:
+- Importe a funcao com: from codigo.alvo import <nome_da_funcao>
+- Use apenas pytest e a biblioteca padrao.
+- Cada teste deve ter nome descritivo comecando com test_.
+- Nao inclua explicacoes, apenas um bloco de codigo Python.
+
+### ENUNCIADO
+{enunciado}
+
+### SOLUCAO DE REFERENCIA
+```python
+{referencia}
+```

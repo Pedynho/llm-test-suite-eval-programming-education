@@ -1,0 +1,2226 @@
+{
+ "funcao": "remove_extras",
+ "semente": 20261116,
+ "casos": [
+  {
+   "categoria": "oficial",
+   "args": "[[1, 1, 1, 2, 3]]",
+   "esperado": "[1, 2, 3]"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[[1, 5, 1, 1, 3, 2]]",
+   "esperado": "[1, 5, 3, 2]"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[[3, 4, 5, 1, 3]]",
+   "esperado": "[3, 4, 5, 1]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[937, -562, 301, -172]]",
+   "esperado": "[937, -562, 301, -172]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[905, -310, 32, 325, -342, 176, -974, 36, -614, 408, -987, 556, 67, 28]]",
+   "esperado": "[905, -310, 32, 325, -342, 176, -974, 36, -614, 408, -987, 556, 67, 28]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[176, -255, 28, 923, -499, 154, 67, -105, 149, -270, 142]]",
+   "esperado": "[176, -255, 28, 923, -499, 154, 67, -105, 149, -270, 142]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[704, 790, 446, -926, -541]]",
+   "esperado": "[704, 790, 446, -926, -541]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-110, -175, -64, 316, -749, 600, -46, 839, -581, -624]]",
+   "esperado": "[-110, -175, -64, 316, -749, 600, -46, 839, -581, -624]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[672, 186, -989, -987]]",
+   "esperado": "[672, 186, -989, -987]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-190, -5, 459, -677]]",
+   "esperado": "[-190, -5, 459, -677]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[484, -717, -490, 488]]",
+   "esperado": "[484, -717, -490, 488]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[122, -516, 584, -196, -765, -661, 211, -834, -583]]",
+   "esperado": "[122, -516, 584, -196, -765, -661, 211, -834, -583]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-571, 17, 286, -994, -145, 674, -755, 881]]",
+   "esperado": "[-571, 17, 286, -994, -145, 674, -755, 881]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[287, 277, -352]]",
+   "esperado": "[287, 277, -352]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[282, -134, 712, -501, -203]]",
+   "esperado": "[282, -134, 712, -501, -203]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[557, -752, -50, 130, 826, 303, -766]]",
+   "esperado": "[557, -752, -50, 130, 826, 303, -766]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-211, -179, 507, 989, 274]]",
+   "esperado": "[-211, -179, 507, 989, 274]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-527, 2, 908, -516, -878, -977, -858, -174, 521]]",
+   "esperado": "[-527, 2, 908, -516, -878, -977, -858, -174, 521]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-937, -617, -951, 235]]",
+   "esperado": "[-937, -617, -951, 235]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-358, -344, 430, 923]]",
+   "esperado": "[-358, -344, 430, 923]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-580, -255, 301, 424, 177, -886, 347, -188, 199, -380, -231, -117]]",
+   "esperado": "[-580, -255, 301, 424, 177, -886, 347, -188, 199, -380, -231, -117]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[446, 791, 965, -746, -982, 386, 217, -374, -986, 131, 883, 961]]",
+   "esperado": "[446, 791, 965, -746, -982, 386, 217, -374, -986, 131, 883, 961]"
+  },
+  {
+   "categoria": "sem_repetidos",
+   "args": "[[-851]]",
+   "esperado": "[-851]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-3, 2, 2, 1, 0, -3, 1, 1, 0, 1, -3, -3]]",
+   "esperado": "[-3, 2, 1, 0]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[3, 0, 2, 2, 2, 0, 2, -2, 1, 2, 3, -1, 2]]",
+   "esperado": "[3, 0, 2, -2, 1, -1]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-1, 2, -3, -1, 2]]",
+   "esperado": "[-1, 2, -3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[1, -3, -2, 3, -3, 2, 0, -2]]",
+   "esperado": "[1, -3, -2, 3, 2, 0]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-1, -2, -3, 1, -2, 0, 2, -2, 2, -1, 1, -3, 2, 1]]",
+   "esperado": "[-1, -2, -3, 1, 0, 2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-1, 1, 2, -1, 0, -3, -1, 0, -1, -3]]",
+   "esperado": "[-1, 1, 2, 0, -3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-1, -3, 1, 2, 3, 2, -2, 2, -1, 3, -3, -3, -2]]",
+   "esperado": "[-1, -3, 1, 2, 3, -2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-3, 0, 1, 0, 2, -3, -3, 1]]",
+   "esperado": "[-3, 0, 1, 2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[2, 0, 0, -1, 2, -2, -2, -2, 0, 2, 1, -2, -2, -1, 3]]",
+   "esperado": "[2, 0, -1, -2, 1, 3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[0, 0, -1, -2, 2, 2, -1, -1, -2, -2, -3, 0, -1, 1, 2]]",
+   "esperado": "[0, -1, -2, 2, -3, 1]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-2, -1, -1, -3, 0, -2, 2, 1]]",
+   "esperado": "[-2, -1, -3, 0, 2, 1]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[3, -2, -3, -2]]",
+   "esperado": "[3, -2, -3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[1, -3, 2, -3, -1, 0, 0, -1]]",
+   "esperado": "[1, -3, 2, -1, 0]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[1, 1, -1, -3, -2, 3, -1]]",
+   "esperado": "[1, -1, -3, -2, 3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[-2, 0, 0, 0, 3, -3]]",
+   "esperado": "[-2, 0, 3, -3]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[3, -1, -3, -3, -1, 3, 1, 0, -2, 0, -1, 3, 0, 0]]",
+   "esperado": "[3, -1, -3, 1, 0, -2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[0, -2, -1, -3, 3, -1, 3, 2, 1, 0, 2, -3, 0, 2, 0]]",
+   "esperado": "[0, -2, -1, -3, 3, 2, 1]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[2, 1, -3, -3, 2, -2, 1, -2, 2, -3]]",
+   "esperado": "[2, 1, -3, -2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[1, 3, -1, -1, 1, 2, -1]]",
+   "esperado": "[1, 3, -1, 2]"
+  },
+  {
+   "categoria": "muitos_repetidos",
+   "args": "[[2, -1, 2, 0, -3, -1, 0, 2, -3]]",
+   "esperado": "[2, -1, 0, -3]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-881, -881, -881, -881, -881, -881, -881, -881, -881, -881, -881]]",
+   "esperado": "[-881]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[394, 394, 394, 394, 394, 394, 394, 394, 394, 394, 394, 394]]",
+   "esperado": "[394]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-615, -615, -615, -615, -615, -615, -615]]",
+   "esperado": "[-615]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-635, -635, -635, -635, -635, -635]]",
+   "esperado": "[-635]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[780, 780, 780, 780, 780, 780]]",
+   "esperado": "[780]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-330, -330, -330, -330, -330, -330, -330, -330, -330]]",
+   "esperado": "[-330]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[861, 861, 861, 861, 861, 861, 861, 861]]",
+   "esperado": "[861]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-276, -276, -276, -276, -276, -276, -276, -276, -276, -276]]",
+   "esperado": "[-276]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[247, 247]]",
+   "esperado": "[247]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[663, 663, 663, 663, 663, 663, 663, 663]]",
+   "esperado": "[663]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[71, 71, 71, 71, 71, 71, 71, 71, 71]]",
+   "esperado": "[71]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[532, 532]]",
+   "esperado": "[532]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-705, -705, -705, -705, -705, -705, -705, -705]]",
+   "esperado": "[-705]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-837, -837]]",
+   "esperado": "[-837]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-452, -452, -452, -452, -452, -452, -452, -452, -452, -452, -452, -452, -452, -452, -452]]",
+   "esperado": "[-452]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[884, 884, 884, 884, 884, 884, 884, 884]]",
+   "esperado": "[884]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-433, -433, -433, -433, -433, -433, -433, -433]]",
+   "esperado": "[-433]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-151, -151, -151, -151, -151, -151]]",
+   "esperado": "[-151]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[99, 99, 99, 99, 99]]",
+   "esperado": "[99]"
+  },
+  {
+   "categoria": "todos_iguais",
+   "args": "[[-226, -226, -226, -226, -226, -226]]",
+   "esperado": "[-226]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[532, 877, 1, -150, -589, -676, -488, 271, -5, 507, -19, -800, 337, 48, 271]]",
+   "esperado": "[532, 877, 1, -150, -589, -676, -488, 271, -5, 507, -19, -800, 337, 48]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[423, -345, 423]]",
+   "esperado": "[423, -345]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-394, -914, 82, -394]]",
+   "esperado": "[-394, -914, 82]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[751, 751]]",
+   "esperado": "[751]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-436, -232, 871, -696, -248, 606, 6, 251, 927, -415, -907, -857, -380, 927]]",
+   "esperado": "[-436, -232, 871, -696, -248, 606, 6, 251, 927, -415, -907, -857, -380]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[515, -809, -620, 515]]",
+   "esperado": "[515, -809, -620]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[75, 355, 392, -867, 101, -939, 344, -889, -381, -566, 603, 344]]",
+   "esperado": "[75, 355, 392, -867, 101, -939, 344, -889, -381, -566, 603]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-685, 304, 665, -631, 973, -158, -920, 304]]",
+   "esperado": "[-685, 304, 665, -631, 973, -158, -920]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-931, -271, 807, 682, -219, 700, 578, -887, 782, -746, 643, 700]]",
+   "esperado": "[-931, -271, 807, 682, -219, 700, 578, -887, 782, -746, 643]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-216, 808, 696, 298, -805, 830, -626, -806, -806]]",
+   "esperado": "[-216, 808, 696, 298, -805, 830, -626, -806]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-758, -396, -795, -172, 23, -926, 347, -795]]",
+   "esperado": "[-758, -396, -795, -172, 23, -926, 347]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[375, -228, 400, 630, 387, -738, 207, -260, -224, 278, -847, 262, -228]]",
+   "esperado": "[375, -228, 400, 630, 387, -738, 207, -260, -224, 278, -847, 262]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-634, 725, -728, 412, 725]]",
+   "esperado": "[-634, 725, -728, 412]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-550, -163, -163]]",
+   "esperado": "[-550, -163]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[601, -285, 524, -285]]",
+   "esperado": "[601, -285, 524]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[697, 901, -25, -57, 0, 760, -25]]",
+   "esperado": "[697, 901, -25, -57, 0, 760]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-977, -209, -401, 371, -2, 327, 352, -695, -271, -727, -271]]",
+   "esperado": "[-977, -209, -401, 371, -2, 327, 352, -695, -271, -727]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-322, -728, 678, -367, 325, -652, 218, 856, 420, 497, 126, 520, 497]]",
+   "esperado": "[-322, -728, 678, -367, 325, -652, 218, 856, 420, 497, 126, 520]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[341, -79, -251, -231, 887, 931, 138, -206, -926, -832, -655, 931]]",
+   "esperado": "[341, -79, -251, -231, 887, 931, 138, -206, -926, -832, -655]"
+  },
+  {
+   "categoria": "repetido_no_fim",
+   "args": "[[-458, 922, -516, 111, 139, -531, -244, 310, 341, 310]]",
+   "esperado": "[-458, 922, -516, 111, 139, -531, -244, 310, 341]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[204, 204, -884, -884, -922, -922, -163, -163, -964, -964, -141, -141, -583, -583]]",
+   "esperado": "[204, -884, -922, -163, -964, -141, -583]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[595, 595, 936, 936, 580, 580, -823, -823, 567, 567]]",
+   "esperado": "[595, 936, 580, -823, 567]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[686, 686, -542, -542, 993, 993, 999, 999]]",
+   "esperado": "[686, -542, 993, 999]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[456, 456, 19, 19, -859, -859, 449, 449]]",
+   "esperado": "[456, 19, -859, 449]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[578, 578, -910, -910, -459, -459, 420, 420, -269, -269]]",
+   "esperado": "[578, -910, -459, 420, -269]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[282, 282, -977, -977, -578, -578, 669, 669, 684, 684, -290, -290]]",
+   "esperado": "[282, -977, -578, 669, 684, -290]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[-388, -388]]",
+   "esperado": "[-388]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[329, 329, -597, -597, 951, 951, -531, -531]]",
+   "esperado": "[329, -597, 951, -531]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[-580, -580, -881, -881, -105, -105, -207, -207, 751, 751]]",
+   "esperado": "[-580, -881, -105, -207, 751]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[-382, -382, -955, -955, 733, 733, 860, 860, 78, 78, -925, -925, 250, 250]]",
+   "esperado": "[-382, -955, 733, 860, 78, -925, 250]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[176, 176, 169, 169, 130, 130, 203, 203, 867, 867, 30, 30]]",
+   "esperado": "[176, 169, 130, 203, 867, 30]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[314, 314, -395, -395, 72, 72]]",
+   "esperado": "[314, -395, 72]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[755, 755, 259, 259, 572, 572, -777, -777, 540, 540]]",
+   "esperado": "[755, 259, 572, -777, 540]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[264, 264, 1, 1, -857, -857, -83, -83, -422, -422, 287, 287, 247, 247]]",
+   "esperado": "[264, 1, -857, -83, -422, 287, 247]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[5, 5]]",
+   "esperado": "[5]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[-239, -239, -819, -819]]",
+   "esperado": "[-239, -819]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[241, 241, 779, 779, 517, 517, -638, -638, -141, -141]]",
+   "esperado": "[241, 779, 517, -638, -141]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[-328, -328, -1, -1, 410, 410]]",
+   "esperado": "[-328, -1, 410]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[957, 957, 987, 987, 823, 823, 608, 608]]",
+   "esperado": "[957, 987, 823, 608]"
+  },
+  {
+   "categoria": "repetidos_adjacentes",
+   "args": "[[47, 47]]",
+   "esperado": "[47]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-4, -5, -1]]",
+   "esperado": "[-4, -5, -1]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-1, -3, -6, -5, -10, -6]]",
+   "esperado": "[-1, -3, -6, -5, -10]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-7, -6, -5, -10, -8, -10, -9, -4, -1, -6, -3]]",
+   "esperado": "[-7, -6, -5, -10, -8, -9, -4, -1, -3]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-3, -9, -8]]",
+   "esperado": "[-3, -9, -8]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-6, -9, -8, -5, -4, -10, -2, -3, -1, -4]]",
+   "esperado": "[-6, -9, -8, -5, -4, -10, -2, -3, -1]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-6, -3]]",
+   "esperado": "[-6, -3]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-6, -6]]",
+   "esperado": "[-6]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-2, -4, -8, -7]]",
+   "esperado": "[-2, -4, -8, -7]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-8, -2, -2]]",
+   "esperado": "[-8, -2]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-7, -9, -7, -2, -1, -10, -4, -7, -5]]",
+   "esperado": "[-7, -9, -2, -1, -10, -4, -5]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-9, -2, -5, -2, -10]]",
+   "esperado": "[-9, -2, -5, -10]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-1, -5, -5, -7, -2, -4, -10, -10, -1, -2, -1]]",
+   "esperado": "[-1, -5, -7, -2, -4, -10]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-9, -1]]",
+   "esperado": "[-9, -1]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-3, -1, -9, -9, -7, -6, -5, -5, -2, -6, -10]]",
+   "esperado": "[-3, -1, -9, -7, -6, -5, -2, -10]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-3, -8, -7, -7, -5, -10, -6, -6, -10, -3, -1]]",
+   "esperado": "[-3, -8, -7, -5, -10, -6, -1]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-10, -8, -3]]",
+   "esperado": "[-10, -8, -3]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-8, -9, -8, -4, -7]]",
+   "esperado": "[-8, -9, -4, -7]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-2, -10, -4, -9, -10, -5, -8, -9, -2, -1, -2, -3, -9, -10]]",
+   "esperado": "[-2, -10, -4, -9, -5, -8, -1, -3]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-7, -6]]",
+   "esperado": "[-7, -6]"
+  },
+  {
+   "categoria": "so_negativos",
+   "args": "[[-4, -4, -5, -7]]",
+   "esperado": "[-4, -5, -7]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-626]]",
+   "esperado": "[-626]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[635]]",
+   "esperado": "[635]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[411]]",
+   "esperado": "[411]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-429]]",
+   "esperado": "[-429]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-566]]",
+   "esperado": "[-566]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-390]]",
+   "esperado": "[-390]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[807]]",
+   "esperado": "[807]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-832]]",
+   "esperado": "[-832]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-153]]",
+   "esperado": "[-153]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-768]]",
+   "esperado": "[-768]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[701]]",
+   "esperado": "[701]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[302]]",
+   "esperado": "[302]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-968]]",
+   "esperado": "[-968]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[518]]",
+   "esperado": "[518]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[594]]",
+   "esperado": "[594]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[580]]",
+   "esperado": "[580]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[-515]]",
+   "esperado": "[-515]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[276]]",
+   "esperado": "[276]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[234]]",
+   "esperado": "[234]"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[[443]]",
+   "esperado": "[443]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -8, -2]]",
+   "esperado": "[9, -8, -2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-10, 13, -16, 19, 17, 11, -4, -2, -6]]",
+   "esperado": "[-10, 13, -16, 19, 17, 11, -4, -2, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-1, -7, -13, 20, -19, -18, 0, -16, 1, -16, -7, -14]]",
+   "esperado": "[-1, -7, -13, 20, -19, -18, 0, -16, 1, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -16, -6, -15, 13, 13, -13, -10, 10]]",
+   "esperado": "[5, -16, -6, -15, 13, -13, -10, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, -5, 15, 7, 9, 3, -10, 10, -16, -12, -8, 14, 19, -8]]",
+   "esperado": "[-4, -5, 15, 7, 9, 3, -10, 10, -16, -12, -8, 14, 19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, 8, -13, 19, 18, 6, -11, 16, 12, 4, 13, 0]]",
+   "esperado": "[20, 8, -13, 19, 18, 6, -11, 16, 12, 4, 13, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, 16, -14, -17, 4, 8, 1, -15, -15, -12]]",
+   "esperado": "[-4, 16, -14, -17, 4, 8, 1, -15, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -10, -11, 2]]",
+   "esperado": "[13, -10, -11, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, 17, -12, -19, -10, 9, 14, 3, -3, 11, 9, -1, -3]]",
+   "esperado": "[-8, 17, -12, -19, -10, 9, 14, 3, -3, 11, -1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -16]]",
+   "esperado": "[9, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 20, 9, 11, 12, 18, -11]]",
+   "esperado": "[12, 20, 9, 11, 18, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-10]]",
+   "esperado": "[-10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -20, -6, -19]]",
+   "esperado": "[16, -20, -6, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-12, -8, 10, -14, 10, -9, -8, -12, -2, 9, 0, 10, -19]]",
+   "esperado": "[-12, -8, 10, -14, -9, -2, 9, 0, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, 9, -6]]",
+   "esperado": "[-5, 9, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[15, 6, 17, 9, 14, 7, -10, 4, 0, 4, 11, -1, -6, 5, -20]]",
+   "esperado": "[15, 6, 17, 9, 14, 7, -10, 4, 0, 11, -1, -6, 5, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -18, 15, 18]]",
+   "esperado": "[9, -18, 15, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, -5, 13, 13, -10, -6, -9, 17, 6, 18, 5, 4, -19, 13]]",
+   "esperado": "[-14, -5, 13, -10, -6, -9, 17, 6, 18, 5, 4, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, -3, 2, -9, -9, -10, 4, 15, -17, 6, -17, -20, -20, 0]]",
+   "esperado": "[-18, -3, 2, -9, -10, 4, 15, -17, 6, -20, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 8]]",
+   "esperado": "[-20, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, 3, -5, -18]]",
+   "esperado": "[14, 3, -5, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 20, 18, 4, 2, -8, 9, 4, 4, 16, 17]]",
+   "esperado": "[3, 20, 18, 4, 2, -8, 9, 16, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -6, -10, -18, 7, -15, -4, -1, -20]]",
+   "esperado": "[16, -6, -10, -18, 7, -15, -4, -1, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-13, 16, -11, 8, 3, -6, -1, 7, 18, -3, -6, -3, 2, 15]]",
+   "esperado": "[-13, 16, -11, 8, 3, -6, -1, 7, 18, -3, 2, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[19, 2, 0, -8, -13, -15, -4, -17, 5, 0, 20, -20, 15]]",
+   "esperado": "[19, 2, 0, -8, -13, -15, -4, -17, 5, 20, -20, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-16, -3, -2, -4, 15, 8, -9, -15, 4, 5]]",
+   "esperado": "[-16, -3, -2, -4, 15, 8, -9, -15, 4, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, -18]]",
+   "esperado": "[1, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, -13, 3, -14, -20, 9]]",
+   "esperado": "[10, -13, 3, -14, -20, 9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[2, 10, 12, 13, 9, 16, -2, -4, 2, -17, -10, 4, 17, -4]]",
+   "esperado": "[2, 10, 12, 13, 9, 16, -2, -4, -17, -10, 4, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, -7, -20, -12, 17, 4, -4, -14, 20, -16, 18, 19, -17]]",
+   "esperado": "[-20, -7, -12, 17, 4, -4, -14, 20, -16, 18, 19, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, -9, 14, 11, -10, -12, 4, -1, -18, -19, 6]]",
+   "esperado": "[-20, -9, 14, 11, -10, -12, 4, -1, -18, -19, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, 16, 11]]",
+   "esperado": "[7, 16, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -10, -14, 8, -9, -7, 17, 16, -2, -1, -5, 1, -12, -17, 0]]",
+   "esperado": "[20, -10, -14, 8, -9, -7, 17, 16, -2, -1, -5, 1, -12, -17, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, 9, 8, 12, 20, -6, 15, -7, -18, -11, 6, -10, -15, 9]]",
+   "esperado": "[-4, 9, 8, 12, 20, -6, 15, -7, -18, -11, 6, -10, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, 10, 13, 19, -1, -11, 20, -13, -18, -3, 5]]",
+   "esperado": "[-17, 10, 13, 19, -1, -11, 20, -13, -18, -3, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, -15, -20, 6, 10, -15, 13, 7, 20, 14, -18, -3, 3, 11, -3]]",
+   "esperado": "[10, -15, -20, 6, 13, 7, 20, 14, -18, -3, 3, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, 10, -17]]",
+   "esperado": "[10, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5]]",
+   "esperado": "[5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, -3, 7, 20, -15, 19, -18, 15, -17, 9]]",
+   "esperado": "[1, -3, 7, 20, -15, 19, -18, 15, -17, 9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, -8, 7, -8, -14, -8, 15, 1, 11, 8, 17, -19]]",
+   "esperado": "[7, -8, -14, 15, 1, 11, 8, 17, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[0, -4]]",
+   "esperado": "[0, -4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, 15, -18, -13, 7, 1, 0, 8]]",
+   "esperado": "[6, 15, -18, -13, 7, 1, 0, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -1, -11, -2, -11, -13, -2, -20]]",
+   "esperado": "[5, -1, -11, -2, -13, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -16, -17, -8, 15, -11, 4, 8, 16, 3, -8, 11]]",
+   "esperado": "[16, -16, -17, -8, 15, -11, 4, 8, 3, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, -12, 10, -19, 2, 4]]",
+   "esperado": "[7, -12, 10, -19, 2, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6]]",
+   "esperado": "[6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, 4, 13, 1, -13, -9]]",
+   "esperado": "[-3, 4, 13, 1, -13, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 15]]",
+   "esperado": "[-19, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -6, 2, 4, 8, -14, 7, 15, -5, -19, 5, 5, 0, -15]]",
+   "esperado": "[13, -6, 2, 4, 8, -14, 7, 15, -5, -19, 5, 0, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-10, -17, -11, -6, -12, 17, -6, 1]]",
+   "esperado": "[-10, -17, -11, -6, -12, 17, 1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, -6, 2, 0, -10, -6, 3, -19, -20, -2, -15, -12]]",
+   "esperado": "[4, -6, 2, 0, -10, 3, -19, -20, -2, -15, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 8, -18, 1]]",
+   "esperado": "[12, 8, -18, 1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, -7]]",
+   "esperado": "[-14, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15, 11, -19, 9, 8, -3, 13]]",
+   "esperado": "[-15, 11, -19, 9, 8, -3, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 8, 7, 18, 17, -18, 2, -14]]",
+   "esperado": "[3, 8, 7, 18, 17, -18, 2, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-2, 0, -12, -14, -13, -5, 16]]",
+   "esperado": "[-2, 0, -12, -14, -13, -5, 16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1]]",
+   "esperado": "[1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-11, 0, 11, -15, -4, 6, 2, 4]]",
+   "esperado": "[-11, 0, 11, -15, -4, 6, 2, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, 9, -12]]",
+   "esperado": "[-5, 9, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -4, 15]]",
+   "esperado": "[20, -4, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, 19, -18, 0, 7, 1, -15, -12]]",
+   "esperado": "[11, 19, -18, 0, 7, 1, -15, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[8, 5, 3, 3, 3, 7, 7, -7, 18, 20, 11]]",
+   "esperado": "[8, 5, 3, 7, -7, 18, 20, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -7, -15]]",
+   "esperado": "[9, -7, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15]]",
+   "esperado": "[-15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -17, 5, 5, -14, 11, -4, -18, 10, -6, 12, 1, 11, -3, -15]]",
+   "esperado": "[13, -17, 5, -14, 11, -4, -18, 10, -6, 12, 1, -3, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, 18, 8]]",
+   "esperado": "[-18, 18, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, 0, 18, 1, 12, 6, -10, -10, 20, 7, 2, 0, 19]]",
+   "esperado": "[-8, 0, 18, 1, 12, 6, -10, 20, 7, 2, 19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -20, -14]]",
+   "esperado": "[16, -20, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, -10, -20, -11, 8, 13, 9, 5, 20, 15, -14]]",
+   "esperado": "[-18, -10, -20, -11, 8, 13, 9, 5, 20, 15, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-9, 8, -12, 3, 0, -3, 18, -17, 14, 14, -11, 3, 17, -12, 14]]",
+   "esperado": "[-9, 8, -12, 3, 0, -3, 18, -17, 14, -11, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, 11, -9, 17, -9, 12, 6, 2, 5, -13, -16, 12]]",
+   "esperado": "[-8, 11, -9, 17, 12, 6, 2, 5, -13, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-10, -13, 17, 9, 6, -8, -1, -18, 18, -9, 13, 18, -19]]",
+   "esperado": "[-10, -13, 17, 9, 6, -8, -1, -18, 18, -9, 13, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -6]]",
+   "esperado": "[20, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-11, 1, -16, -3, -20, 2, -13, 2, -12, -18, 6]]",
+   "esperado": "[-11, 1, -16, -3, -20, 2, -13, -12, -18, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -19, -20]]",
+   "esperado": "[5, -19, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, 20, 17, 18, -20, 18, 1, -4, -11, -4, 7, 20, -9, 6, 20]]",
+   "esperado": "[-5, 20, 17, 18, -20, 1, -4, -11, 7, -9, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, 4, 2, 7, -4, 10, -10, 18, 14]]",
+   "esperado": "[-18, 4, 2, 7, -4, 10, -10, 18, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 9, -9, 12, -7, -2, -5, -2, -1, -7, 3, 4, -8, 15]]",
+   "esperado": "[-20, 9, -9, 12, -7, -2, -5, -1, 3, 4, -8, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, 2, -3, 8, 9, -15, 9, 13, 12, 13, 4, -9, -20]]",
+   "esperado": "[16, 2, -3, 8, 9, -15, 13, 12, 4, -9, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-2, -9, 12, 15, -1, -16, -10, -7, 14]]",
+   "esperado": "[-2, -9, 12, 15, -1, -16, -10, -7, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 5, -17, 3, 10]]",
+   "esperado": "[-19, 5, -17, 3, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-9, 9, 18, -9, -9, 14]]",
+   "esperado": "[-9, 9, 18, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-12, 8, 13, -5, -1, -20, 20, 8, -11, -1, -18, -8, 2, -6]]",
+   "esperado": "[-12, 8, 13, -5, -1, -20, 20, -11, -18, -8, 2, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -12, -20, -14, 5, 14, -6, -7, -20, -19, 15, -19, -13, 18, 7]]",
+   "esperado": "[16, -12, -20, -14, 5, 14, -6, -7, -19, 15, -13, 18, 7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, -15]]",
+   "esperado": "[-8, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[15, 13, -15]]",
+   "esperado": "[15, 13, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[2, -1, 16, 13, 9, -3, 0, -9]]",
+   "esperado": "[2, -1, 16, 13, 9, -3, 0, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, 1, -7]]",
+   "esperado": "[13, 1, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[0, 12, 18, 10, -10, -12, 3]]",
+   "esperado": "[0, 12, 18, 10, -10, -12, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, -10, 18, 17, 12, -6, -5, 15, 14, 13, 18, 19, 1, 16]]",
+   "esperado": "[-7, -10, 18, 17, 12, -6, -5, 15, 14, 13, 19, 1, 16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, 5]]",
+   "esperado": "[-7, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, 3]]",
+   "esperado": "[-4, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, -19, 11, 12, -7, -13, -9]]",
+   "esperado": "[-19, 11, 12, -7, -13, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 18, -18, -8, -9, -12, -9, -19, 19, -9]]",
+   "esperado": "[-19, 18, -18, -8, -9, -12, 19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[19, -15, -18, 13, 19, -8, 6, 2, 9, -20, -15]]",
+   "esperado": "[19, -15, -18, 13, -8, 6, 2, 9, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, 9, -15, -18, -13, 7, -4, 5]]",
+   "esperado": "[-18, 9, -15, -13, 7, -4, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17, 13, 4, 12, 18]]",
+   "esperado": "[17, 13, 4, 12, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, 20, 16, -2, 18]]",
+   "esperado": "[7, 20, 16, -2, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, 6, 14, 11, 12, -15, -1, -8, 3]]",
+   "esperado": "[4, 6, 14, 11, 12, -15, -1, -8, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-11, 2, 6, 2, 3, 5, 12, -7, 15, -13, -9]]",
+   "esperado": "[-11, 2, 6, 3, 5, 12, -7, 15, -13, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[2, 13, 20, -8, -16, -13, -9, -2]]",
+   "esperado": "[2, 13, 20, -8, -16, -13, -9, -2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, -19, 3, -17, -13]]",
+   "esperado": "[-19, 3, -17, -13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 19, 0, 9, -3, 8, -1, -13, -3, 5, -12, -18]]",
+   "esperado": "[3, 19, 0, 9, -3, 8, -1, -13, 5, -12, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, -9, -16, 17, -20, -16, -11, -9, 1, -4, -20, 12, 8]]",
+   "esperado": "[1, -9, -16, 17, -20, -11, -4, 12, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, -7, 5, -15, 2, -16, -13, -5, 6]]",
+   "esperado": "[-7, 5, -15, 2, -16, -13, -5, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -19, 17, 0, 0]]",
+   "esperado": "[5, -19, 17, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, -1, 2, -1, -15, -18, 20]]",
+   "esperado": "[-18, -1, 2, -15, 20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, -3, 13, 13, -12, 4]]",
+   "esperado": "[10, -3, 13, -12, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, -13, 3, 10, -14, 15, -3, -9, -11, -5, -5]]",
+   "esperado": "[-3, -13, 3, 10, -14, 15, -9, -11, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, -7, 1, 4]]",
+   "esperado": "[-17, -7, 1, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-13, -3, 11, 19, -4, -4, 6, -2, -15, -6, -4, 16, -7, -7]]",
+   "esperado": "[-13, -3, 11, 19, -4, 6, -2, -15, -6, 16, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, 14, -12, 18, -8, -4, -20, -4, 2, -8, -9, -15, -4, 0]]",
+   "esperado": "[18, 14, -12, -8, -4, -20, 2, -9, -15, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 12, 8, -2, 0]]",
+   "esperado": "[-20, 12, 8, -2, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -12, 17, 0]]",
+   "esperado": "[20, -12, 17, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, 5, 20, 10]]",
+   "esperado": "[18, 5, 20, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, 15, -3, 20, -2, -14, -15]]",
+   "esperado": "[13, 15, -3, 20, -2, -14, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, 10, 14, 7, 15, 18]]",
+   "esperado": "[-7, 10, 14, 7, 15, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, 8, -18]]",
+   "esperado": "[-17, 8, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 4, -19, 1, -20, -11, -15, -2, 5, -15, 5, -6, -2, 3]]",
+   "esperado": "[-20, 4, -19, 1, -11, -15, -2, 5, -6, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, -3, -4, 17, -15, -19, -5, 20, -17, 6, -1, -15, 12, -13, -18]]",
+   "esperado": "[4, -3, -4, 17, -15, -19, -5, 20, -17, 6, -1, 12, -13, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, 13, -5, -18, 1, 10, 18, 17, 12, -13, 12, -5, 6]]",
+   "esperado": "[1, 13, -5, -18, 10, 18, 17, 12, -13, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, 12, -12, 0, 8, -16, 0, 0, 10, -18, -3, 4]]",
+   "esperado": "[-8, 12, -12, 0, 8, -16, 10, -18, -3, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[15, -18, -7, -6, 14, 13, -18, -15]]",
+   "esperado": "[15, -18, -7, -6, 14, 13, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, -15, -14, 2, 12]]",
+   "esperado": "[-6, -15, -14, 2, 12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-16, -4, -1, -10, -10, 4, -13, -16, 1, -18, 0]]",
+   "esperado": "[-16, -4, -1, -10, 4, -13, 1, -18, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17]]",
+   "esperado": "[17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-1, 13, -4, -4, 16, -15, -12, 4]]",
+   "esperado": "[-1, 13, -4, 16, -15, -12, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-2, -5, -11, -1, 4, 16, 0, -14, 3]]",
+   "esperado": "[-2, -5, -11, -1, 4, 16, 0, -14, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 7, -20, 11, 3, -13, -1, 4, 7, -16, 18, -17, 5, -1, -3]]",
+   "esperado": "[3, 7, -20, 11, -13, -1, 4, -16, 18, -17, 5, -3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, 2, 2]]",
+   "esperado": "[-5, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, -7, -15, 14]]",
+   "esperado": "[-4, -7, -15, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15, 7, 5, -8, -12, 5, 0, 18, 18, 13, 0, 4, -1]]",
+   "esperado": "[-15, 7, 5, -8, -12, 0, 18, 13, 4, -1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-10, 14, -12, -16, 11, -16, -1, 9, 3]]",
+   "esperado": "[-10, 14, -12, -16, 11, -1, 9, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -11, 9, 16, -5, 15, -11]]",
+   "esperado": "[5, -11, 9, 16, -5, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[19, 6, -4, 1, 8, -15, 17]]",
+   "esperado": "[19, 6, -4, 1, 8, -15, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, -9, -10, 20, -7]]",
+   "esperado": "[14, -9, -10, 20, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17, -5, 4, 3, -18, 8, -15, 1, 15, 16, 3, -4, 12, 7, -20]]",
+   "esperado": "[17, -5, 4, 3, -18, 8, -15, 1, 15, 16, -4, 12, 7, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -9, -9, -11, -18, -8, -9, -10, -3, 15, -4, -13, -9, -18]]",
+   "esperado": "[9, -9, -11, -18, -8, -10, -3, 15, -4, -13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, 14, 9, -18, 6]]",
+   "esperado": "[-17, 14, 9, -18, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-13, -16, 1, -16, -10, -15, -16, 14, -20, 9, 18, -5]]",
+   "esperado": "[-13, -16, 1, -10, -15, 14, -20, 9, 18, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, -4, 6, 6, 20, 7, 11, -20]]",
+   "esperado": "[-17, -4, 6, 20, 7, 11, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, 17, -13, -17, 9, -2, -5]]",
+   "esperado": "[-14, 17, -13, -17, 9, -2, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, 20, 15]]",
+   "esperado": "[6, 20, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 7, 4, 20, -11, -16, 4, 20, -15, -7, 4, 17, 17, -7, 13]]",
+   "esperado": "[12, 7, 4, 20, -11, -16, -15, -7, 17, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 4, -20, -13, 5, 2, 6, -19, -4, -15, 19]]",
+   "esperado": "[3, 4, -20, -13, 5, 2, 6, -19, -4, -15, 19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[8, -8, -12, 13]]",
+   "esperado": "[8, -8, -12, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, -6, 16, 12, -9, 11, 0, -15, 16, -19, -1, 13]]",
+   "esperado": "[10, -6, 16, 12, -9, 11, 0, -15, -19, -1, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-1, -18, 18, 3, -17, -9, -9, -17, 6, 7, 4, 20, 17, 8]]",
+   "esperado": "[-1, -18, 18, 3, -17, -9, 6, 7, 4, 20, 17, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -6, -19, -2, 8, 10, -18, 1, 17, -1, 12, -9, -11, -12]]",
+   "esperado": "[9, -6, -19, -2, 8, 10, -18, 1, 17, -1, 12, -9, -11, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 16, 13]]",
+   "esperado": "[-19, 16, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -14, 5, -6, 7, -4, 20, 1, 9, -17, -14, -2, 13, -1, -12]]",
+   "esperado": "[16, -14, 5, -6, 7, -4, 20, 1, 9, -17, -2, 13, -1, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 0, 12, 3, -10, -18, 3, 1, -8, -7, 5, -20, 10, 6, -4]]",
+   "esperado": "[-19, 0, 12, 3, -10, -18, 1, -8, -7, 5, -20, 10, 6, -4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, 19, 6, 7, -2, -12]]",
+   "esperado": "[16, 19, 6, 7, -2, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-2, -1, 20, 9, -12, 1, -11, -9, -8, -1, 6]]",
+   "esperado": "[-2, -1, 20, 9, -12, 1, -11, -9, -8, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, -8, 0, 5, 17, 6, 19, 19, 12]]",
+   "esperado": "[18, -8, 0, 5, 17, 6, 19, 12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, -13, -12, 5, 7, 2, -20, -10]]",
+   "esperado": "[3, -13, -12, 5, 7, 2, -20, -10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[8, -19, 8, -3, -4, 2]]",
+   "esperado": "[8, -19, -3, -4, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[15, 1, -19, 11, -20, -7, 10, -17, -3]]",
+   "esperado": "[15, 1, -19, 11, -20, -7, 10, -17, -3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[2, 2, 12, -14, -14, -9, -17, -1]]",
+   "esperado": "[2, 12, -14, -9, -17, -1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, -7, -9, 20, 9, 6, 5, 16]]",
+   "esperado": "[5, -7, -9, 20, 9, 6, 16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-9]]",
+   "esperado": "[-9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, -12, 14]]",
+   "esperado": "[7, -12, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-9, 14, 13, -18, -3, -16, 17, 10, 18, -13, 13, 7, -14, 13, -17]]",
+   "esperado": "[-9, 14, 13, -18, -3, -16, 17, 10, 18, -13, 7, -14, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, 9, 8, 6, 15, 20, 2, -12, -4, -14, 14, 12, -7]]",
+   "esperado": "[-14, 9, 8, 6, 15, 20, 2, -12, -4, 14, 12, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, 4, -15, -11, 19, -7, 2, 5]]",
+   "esperado": "[-5, 4, -15, -11, 19, -7, 2, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 8, 12, -20, -7, 13, -7, 11, -17, 14, 12, -11, 13]]",
+   "esperado": "[3, 8, 12, -20, -7, 13, 11, -17, 14, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-16, -19, 16, 17, 5, -9, -14, -20, -20, -8, -10]]",
+   "esperado": "[-16, -19, 16, 17, 5, -9, -14, -20, -8, -10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, -15, 19, 16, 1, 8]]",
+   "esperado": "[-7, -15, 19, 16, 1, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, -18, -16, -17, 10, -9, -11, -11, 1, 17]]",
+   "esperado": "[6, -18, -16, -17, 10, -9, -11, 1, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-16, 0, 20, 7, -10, -11, 1]]",
+   "esperado": "[-16, 0, 20, 7, -10, -11, 1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 0, 12, -2, -3, -12]]",
+   "esperado": "[3, 0, 12, -2, -3, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, -8, 2, 0, -5, 6]]",
+   "esperado": "[-3, -8, 2, 0, -5, 6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, -14, -3, -7, -7, 11, -19, 0, -18]]",
+   "esperado": "[-5, -14, -3, -7, 11, -19, 0, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, -20, -13, -14]]",
+   "esperado": "[14, -20, -13, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-13, 8]]",
+   "esperado": "[-13, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, -2, -10, -10, -11, 15, 4, -3, -7, 13, 14, -9]]",
+   "esperado": "[14, -2, -10, -11, 15, 4, -3, -7, 13, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -20, 10, -1, 13, -10, 18, 1, -16, -3, 12, -17]]",
+   "esperado": "[13, -20, 10, -1, -10, 18, 1, -16, -3, 12, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17, -13, -13]]",
+   "esperado": "[17, -13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 18, -20, 9, 14, -18, -11, -18, 12, 9]]",
+   "esperado": "[12, 18, -20, 9, 14, -18, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, 1, -20]]",
+   "esperado": "[20, 1, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15, -3, 19, 5, -5]]",
+   "esperado": "[-15, -3, 19, 5, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, 19, -9]]",
+   "esperado": "[18, 19, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 13, -1, 18, -6, 3, 9, 20]]",
+   "esperado": "[-19, 13, -1, 18, -6, 3, 9, 20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, 16, 5, 13, -5, -20, 4, 0, 3, 18, -20, -16]]",
+   "esperado": "[20, 16, 5, 13, -5, -20, 4, 0, 3, 18, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, -17, -8, 5, 15, -7, -16]]",
+   "esperado": "[-6, -17, -8, 5, 15, -7, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, -11, -12, 17, -9, 16]]",
+   "esperado": "[-18, -11, -12, 17, -9, 16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, 13, -11, -20, 15, 3, -2, 11, 4]]",
+   "esperado": "[-6, 13, -11, -20, 15, 3, -2, 11, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-19, 17, -19, -15, -13, -12, -19, -5, -19]]",
+   "esperado": "[-19, 17, -15, -13, -12, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, -18]]",
+   "esperado": "[6, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, -18, 19, -4, -14, 10]]",
+   "esperado": "[-7, -18, 19, -4, -14, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, -4, -20, -16, 13, -20]]",
+   "esperado": "[3, -4, -20, -16, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, 9, -3, 18, -6, 20, 17, 3, 13, -16, 3]]",
+   "esperado": "[20, 9, -3, 18, -6, 17, 3, 13, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 18, -9, 10, -17, 8, -15, 14, 4, 2, -20, -10, 11]]",
+   "esperado": "[12, 18, -9, 10, -17, 8, -15, 14, 4, 2, -20, -10, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, 16, -13, -1, 20, -17, -16, 15, 1, -13, -6, -11, 18]]",
+   "esperado": "[11, 16, -13, -1, 20, -17, -16, 15, 1, -6, -11, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, -5, -15, 2, 1, -11]]",
+   "esperado": "[-14, -5, -15, 2, 1, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[19, 1, -11, 1, 2, 9, 14, 7, 20, -10, 16, 3]]",
+   "esperado": "[19, 1, -11, 2, 9, 14, 7, 20, -10, 16, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, -14, 18, 3, -14, 8, -19, -14, 8, 7, -19]]",
+   "esperado": "[7, -14, 18, 3, 8, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15, 9, 18, 16, -10, -2, 3, 1, 19, 14, -20, -4, -3, -12, 16]]",
+   "esperado": "[-15, 9, 18, 16, -10, -2, 3, 1, 19, 14, -20, -4, -3, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-11, -18, -13]]",
+   "esperado": "[-11, -18, -13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, 14, 11, -20, -20, -16, 15, 13, 19, 3, -16, 1, 19, -6]]",
+   "esperado": "[-6, 14, 11, -20, -16, 15, 13, 19, 3, 1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, 11]]",
+   "esperado": "[-6, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, 1, 8, -3, 8, -5, 13]]",
+   "esperado": "[11, 1, 8, -3, -5, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[10, 19, -2, -6, 8, 17, 18]]",
+   "esperado": "[10, 19, -2, -6, 8, 17, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, 17, -17, 3, 6, -6, -12]]",
+   "esperado": "[-8, 17, -17, 3, 6, -6, -12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-16, 11, 6, 10, -17, -6, 9, 19, 18, -7]]",
+   "esperado": "[-16, 11, 6, 10, -17, -6, 9, 19, 18, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, 12]]",
+   "esperado": "[6, 12]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-6, 3, 7, 4, -10, -5, -7, 18, -2, 1, 3, -20, -15]]",
+   "esperado": "[-6, 3, 7, 4, -10, -5, -7, 18, -2, 1, -20, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-8, -7, -14, 10]]",
+   "esperado": "[-8, -7, -14, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, -3, 18, -5, 15, -13, 11, 8]]",
+   "esperado": "[18, -3, -5, 15, -13, 11, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, 16, -14, -20, 2, -12, -3, 20, 3, -20, 14, 17]]",
+   "esperado": "[3, 16, -14, -20, 2, -12, -3, 20, 14, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -7, 2, -20, -15, -13, -2]]",
+   "esperado": "[13, -7, 2, -20, -15, -13, -2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, -12, -3]]",
+   "esperado": "[18, -12, -3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -1]]",
+   "esperado": "[9, -1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[13, -19]]",
+   "esperado": "[13, -19]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, -10, 11, -2, 20, -16, -12, -11]]",
+   "esperado": "[6, -10, 11, -2, 20, -16, -12, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, -10, 20, -11, 11, 4]]",
+   "esperado": "[-14, -10, 20, -11, 11, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-11, 3, 19, 6, -3]]",
+   "esperado": "[-11, 3, 19, 6, -3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, 19, -2, 5, -18, 6, 11, -8, -20, 13, -6, 20, 7, -10, -16]]",
+   "esperado": "[4, 19, -2, 5, -18, 6, 11, -8, -20, 13, -6, 20, 7, -10, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1]]",
+   "esperado": "[1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, 4, -14, -16, 8, -13, 18, -8, -15]]",
+   "esperado": "[4, -14, -16, 8, -13, 18, -8, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, 14, -12, -17, -5, 5, -15, 20, -15, 0, -5, 7]]",
+   "esperado": "[12, 14, -12, -17, -5, 5, -15, 20, 0, 7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[8, -18, 20, 10, 9, 3, -10, 14, 0, -17]]",
+   "esperado": "[8, -18, 20, 10, 9, 3, -10, 14, 0, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, -9, 0]]",
+   "esperado": "[-17, -9, 0]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14]]",
+   "esperado": "[-14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[12, -7, -4, -16, -9, -3, 5, -9, -10, -8, 2, 5]]",
+   "esperado": "[12, -7, -4, -16, -9, -3, 5, -10, -8, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -14, 1, 1]]",
+   "esperado": "[20, -14, 1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -17]]",
+   "esperado": "[9, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[9, -3, 18]]",
+   "esperado": "[9, -3, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17, -10, -16, 18, -20, 17]]",
+   "esperado": "[17, -10, -16, 18, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-5, -15, -18, -8, -7]]",
+   "esperado": "[-5, -15, -18, -8, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 18, 18, 12, 16, 10]]",
+   "esperado": "[-20, 18, 12, 16, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, 15, 6, 1, -16, -20, -5, 15, -8, -2, 8, 5, 0, 18]]",
+   "esperado": "[-14, 15, 6, 1, -16, -20, -5, -8, -2, 8, 5, 0, 18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, -14]]",
+   "esperado": "[11, -14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17]]",
+   "esperado": "[-17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, 5, -19, 4]]",
+   "esperado": "[-3, 5, -19, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-1, -9, -9, 14]]",
+   "esperado": "[-1, -9, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, -6, 11, -6, -7, -17, -11]]",
+   "esperado": "[1, -6, 11, -7, -17, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 17, -20, -10, 16, -8, -18, -8]]",
+   "esperado": "[-20, 17, -10, 16, -8, -18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, 17]]",
+   "esperado": "[11, 17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, 18, 3, 0, -8, 2, 6, -13, 7, -11]]",
+   "esperado": "[6, 18, 3, 0, -8, 2, -13, 7, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[3, -13, 5, 16, 10, 9, -17]]",
+   "esperado": "[3, -13, 5, 16, 10, 9, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, -14, 8, 9, 11, -4, -6]]",
+   "esperado": "[-4, -14, 8, 9, 11, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[20, -14, -3, 13, 0, -2, 3, 3, 17, 16, 18, -7]]",
+   "esperado": "[20, -14, -3, 13, 0, -2, 3, 17, 16, 18, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-2, -8, 10, -15, 16, 13, -9, 8, 12, -9, 1, -16]]",
+   "esperado": "[-2, -8, 10, -15, 16, 13, -9, 8, 12, 1, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, 10, 10, -18, -18, -1, -19, 8, -9, -18, 2, -6, 14, -5, -1]]",
+   "esperado": "[-3, 10, -18, -1, -19, 8, -9, 2, -6, 14, -5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, -16, 10, -2, 14, 3]]",
+   "esperado": "[18, -16, 10, -2, 14, 3]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, 15, 0, 0, -12, -19, 1, 3, 19, 10, 6, -2, -2, 8, -15]]",
+   "esperado": "[-17, 15, 0, -12, -19, 1, 3, 19, 10, 6, -2, 8, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-20, 10, 19, 5]]",
+   "esperado": "[-20, 10, 19, 5]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-14, -16, 9, 9, -17, -3, -3, 9, -11]]",
+   "esperado": "[-14, -16, 9, -17, -3, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, 3, 15, -8, 2, -10, 19, -3, -9]]",
+   "esperado": "[16, 3, 15, -8, 2, -10, 19, -3, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, 17, -20, -13, -7, -5, 4]]",
+   "esperado": "[16, 17, -20, -13, -7, -5, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18, 8, -20, 8, -1, 7, 10]]",
+   "esperado": "[18, 8, -20, -1, 7, 10]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, 10, -12, 20, 18, 2, -4, -1, -15]]",
+   "esperado": "[-4, 10, -12, 20, 18, 2, -1, -15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[17, 14, -19, 17, 3, 4, -8, -4, -5, 16, -4, 3, 8, 2, 3]]",
+   "esperado": "[17, 14, -19, 3, 4, -8, -4, -5, 16, 8, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[6, 11]]",
+   "esperado": "[6, 11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-18, 12, -3, 15, -11, -19, 19, -19, -14, 2, -8, 3, -6, -14]]",
+   "esperado": "[-18, 12, -3, 15, -11, -19, 19, -14, 2, -8, 3, -6]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, 2]]",
+   "esperado": "[14, 2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, 11, -5, 18, -1, -13, -16]]",
+   "esperado": "[7, 11, -5, 18, -1, -13, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[]]",
+   "esperado": "[]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4]]",
+   "esperado": "[4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, -4, 2, 1, -17, 15, -12, -8, 12, -3, 13, -16, -7]]",
+   "esperado": "[11, -4, 2, 1, -17, 15, -12, -8, 12, -3, 13, -16, -7]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-7, 0, 8, 11, 4, 4]]",
+   "esperado": "[-7, 0, 8, 11, 4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-17, -4, -15, -6, -18, 16, 11, -7, -9, -18]]",
+   "esperado": "[-17, -4, -15, -6, -18, 16, 11, -7, -9]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[8, -5, 7, -9, -2, -12, -17, -20, -4, 4, 8, 15, -8]]",
+   "esperado": "[8, -5, 7, -9, -2, -12, -17, -20, -4, 4, 15, -8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-1, 9, 2, -3, 15, -5, 4, 1, 11, -2, -17]]",
+   "esperado": "[-1, 9, 2, -3, 15, -5, 4, 1, 11, -2, -17]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-4, -10, 14, 10, -12, 3, -20, 8]]",
+   "esperado": "[-4, -10, 14, 10, -12, 3, -20, 8]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, -10, -2, -20, 15, -9, -10, 8, 20, -20]]",
+   "esperado": "[14, -10, -2, -20, 15, -9, 8, 20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[5, 3, -16, -16, 17, -7, 15, 11, -20]]",
+   "esperado": "[5, 3, -16, 17, -7, 15, 11, -20]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-12, -13, -1, -5, -19, 12, -10, -6, 13]]",
+   "esperado": "[-12, -13, -1, -5, -19, 12, -10, -6, 13]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-3, -2, -5, 14, 15, -10, -7, -20, 16, -3, -19, -12, 0, -1, -19]]",
+   "esperado": "[-3, -2, -5, 14, 15, -10, -7, -20, 16, -19, -12, 0, -1]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[1, -17, -17, 1, -5, -4, -14, 13, 18, 15]]",
+   "esperado": "[1, -17, -5, -4, -14, 13, 18, 15]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[4, 12, 1, 7, -5, -16]]",
+   "esperado": "[4, 12, 1, 7, -5, -16]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18]]",
+   "esperado": "[18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[16, -12, -2, -18, -7, -16, 13, -3, -8, -19, 5, -14, 0, 14, -2]]",
+   "esperado": "[16, -12, -2, -18, -7, -16, 13, -3, -8, -19, 5, -14, 0, 14]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[-15, 1, -10, -20, -18, -18, 7, -4, -4]]",
+   "esperado": "[-15, 1, -10, -20, -18, 7, -4]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[11, -20, 6, 6, 7, -2]]",
+   "esperado": "[11, -20, 6, 7, -2]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[18]]",
+   "esperado": "[18]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[7, 17, -5, 14, -16, -4, 0, -8, -10, 9, 8, -10, 2, -11]]",
+   "esperado": "[7, 17, -5, 14, -16, -4, 0, -8, -10, 9, 8, 2, -11]"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[[14, 0, 15, -9, -19, -2, -6, -3, -10, -20, -14, 3, 3, -10]]",
+   "esperado": "[14, 0, 15, -9, -19, -2, -6, -3, -10, -20, -14, 3]"
+  }
+ ]
+}

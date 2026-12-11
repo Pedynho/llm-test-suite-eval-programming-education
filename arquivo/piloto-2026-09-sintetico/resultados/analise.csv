@@ -1,0 +1,7 @@
+exercicio,modelo,execucao,executavel,passa_na_referencia,n_testes,n_assercoes,cobertura_linha,cobertura_ramo,mutantes_total,mutantes_sobreviventes,mutation_score,incorretas,incorretas_detectadas,taxa_deteccao,corretas,corretas_reprovadas,taxa_falso_alarme
+top_k,claude,run1,True,True,8,8,100.0,100.0,8,2,75.0,8,7,87.5,6,0,0.0
+top_k,claude,run2,True,True,6,6,100.0,100.0,8,2,75.0,8,6,75.0,6,0,0.0
+top_k,claude,run3,True,True,5,5,100.0,100.0,8,1,87.5,8,3,37.5,6,0,0.0
+top_k,deepseek,run1,True,True,4,4,100.0,100.0,8,2,75.0,8,5,62.5,6,0,0.0
+top_k,deepseek,run2,True,True,3,3,100.0,100.0,8,1,87.5,8,4,50.0,6,0,0.0
+top_k,deepseek,run3,True,True,7,7,100.0,100.0,8,1,87.5,8,6,75.0,6,0,0.0

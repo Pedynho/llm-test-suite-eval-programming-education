@@ -1,0 +1,5 @@
+exercicio,mutantes_total,mutantes_sobreviventes,mutation_score
+remove_extras_refactory,3,0,100.0
+search_refactory,2,0,100.0
+sort_age_refactory,19,3,84.21052631578948
+top_k_refactory,6,0,100.0

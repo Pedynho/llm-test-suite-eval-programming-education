@@ -1,0 +1,2361 @@
+{
+ "funcao": "search",
+ "semente": 20261116,
+ "casos": [
+  {
+   "categoria": "oficial",
+   "args": "[42, (-5, 1, 3, 5, 7, 10)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[42, [1, 5, 10]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[5, (1, 5, 10)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[7, [1, 5, 10]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[3, (1, 5, 10)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[-5, (1, 5, 10)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[10, (-5, -1, 3, 5, 7, 10)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[-100, (-5, -1, 3, 5, 7, 10)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[0, (-5, -1, 3, 5, 7, 10)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[100, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "oficial",
+   "args": "[-100, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-570, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[301, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[905, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[325, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-974, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[408, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[67, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[176, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[28, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[154, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[149, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-474, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[446, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[173, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-64, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[600, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-581, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[672, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-987, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "vazia",
+   "args": "[-190, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-752, (-717, -606, 484)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-875, (-834, -765, -661, -583, -516, -196, -78, 211, 584)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-157, [-145]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-793, (-752, -501, -406, -352, -204, -203, -134, 277, 282, 557, 712)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-420, (-380, -211)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-989, (-977, -878, -858, -527, -516, -174, 2, 521, 908)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[214, [235]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-584, [-580, -255, 301, 430, 502, 923]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-1002, [-982, -746, -380, -231, -188, -117, 199, 446, 480, 791, 965]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[128, [131]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[13, (61, 878)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-1037, [-995, -838, -784, -215, -133, 146, 198, 207, 234]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-883, [-859, -503, -348, -287, -35, 55, 302, 355, 426, 527, 537, 958]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-936, [-927, -799, -584, -540, -455, -44, 256, 422, 729, 804, 806, 985]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[916, [948]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-849, (-825, -503, -482, -445, -270, -168, -80, 30, 68, 152, 345, 411, 413, 471, 839)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-1026, [-985, -869, -318, -295, 246, 861, 935, 988]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-943, [-939, -883, -882, -690, -680, -404, -387, -202, -89, 50, 300, 525, 560, 791]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-746, (-703, -540, -507, -323, -228, -204, 435, 478, 489)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "menor_que_todos",
+   "args": "[-702, (-654, -545, -399, -276, -192, 10, 483, 538, 602, 871)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[998, (-885, -611, -514, -348, -95, 953)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[1017, (-962, -537, -393, -250, 973)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[937, [-988, -945, -669, -546, -387, 271, 641, 873, 889]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[-423, (-445,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[168, [-774, -374, 77, 159]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[1002, [-873, -662, -537, -405, -155, -50, -14, 353, 646, 727, 749, 870, 985]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[910, (872,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[901, [-735, -367, -173, -138, -30, 628, 891]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[778, (-868, -242, 260, 513, 661, 777)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[1035, [-977, -784, -192, -167, 149, 309, 515, 996]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[444, [-799, -616, 48, 423]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[398, (-460, -317, 121, 358, 372)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[938, [-240, 894]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[969, [-881, 925]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[812, (-635, -380, -291, 780)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[840, (-961, -909, -837, -705, -276, -217, -211, -199, -10, 71, 88, 247, 532, 663, 815)]",
+   "esperado": "15"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[840, (-450, -151, -145, 99, 823)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[922, (-800, -676, -589, -488, -150, -19, -5, 1, 48, 271, 337, 507, 532, 877)]",
+   "esperado": "14"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[94, (-914, -896, -854, -656, -394, 82)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "maior_que_todos",
+   "args": "[937, [-907, -857, -696, -436, -415, -380, -248, -232, 6, 251, 606, 871, 927]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-944, (-944, -939, -889, -867, -809, -620, 75, 101, 344, 355, 392, 400)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-931, [-931, -920, -685, -631, -556, -271, -213, -158, -114, 304, 364, 665, 973]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-887, (-887, -746, 575, 578, 643, 700, 782)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-806, [-806, -805, -626, 298, 696, 808, 830]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-926, (-926, -795, -758, -396, -172, 23, 347)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-847, [-847, -738, -260, -228, -224, 207, 262, 278, 387, 400, 630]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-728, (-728, -634, 412, 725)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-739, [-739, -375, -163, 165]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-977, (-977, -457, -394, -245, -209, -57, -25, 0, 236, 697, 760, 901)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-727, [-727, -695, -322, -271, 127, 327, 352, 491]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-652, (-652, -367, 126, 218, 246, 304, 325, 341, 420, 497, 520, 856, 907, 933)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-926, (-926, -832, -655, -206, 138, 887, 931)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-531, (-531, -516, 111, 139, 922)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-964, [-964, -922, -884, -583, -163, -141, -10, 204, 247, 566, 595]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-202, [-202, 567]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-910, [-910, -859, -459, 19, 79, 449, 456, 578]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-977, [-977, -941, -597, -578, -388, -290, -209, 282, 329, 669, 684]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-955, [-955, -881, -580, -382, -207, -105, 733, 749, 751, 860]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-395, [-395, -391, 30, 130, 169, 176, 203, 290, 314, 867]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_primeiro",
+   "args": "[-857, (-857, -777, -766, -422, -83, 1, 5, 247, 259, 264, 287, 540, 572, 766)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[241, [40, 241]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[-141, (-437, -328, -141)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[987, (-789, -677, 47, 608, 823, 957, 987)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[580, (-925, -483, -437, -352, -301, -19, 218, 272, 297, 406, 580)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[931, [-922, -666, -255, 895, 931]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[840, (-816, -671, -415, -176, -73, 8, 231, 281, 527, 561, 567, 667, 840)]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[872, (-854, -657, -413, -283, -143, 324, 331, 554, 630, 872)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[904, (-831, -823, -443, -420, -407, -152, -8, 17, 205, 559, 870, 904)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[131, (-727, -702, -653, -586, 103, 118, 131)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[270, [-935, -155, 138, 270]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[720, (-850, -444, -348, 56, 128, 720)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[574, [-969, -905, -493, -355, -240, -133, 113, 142, 203, 574]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[341, [226, 341]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[949, [-941, -865, -783, -553, -384, -377, -290, -279, 81, 235, 462, 784, 905, 949]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[916, (-692, -557, -553, -332, 337, 490, 599, 916)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[981, [-917, -901, -733, -731, -384, -37, 261, 486, 497, 565, 568, 746, 981]]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[939, [-776, -682, -671, -577, -472, -140, -79, 353, 382, 767, 939]]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[799, [-980, -953, -823, -799, -708, -249, -110, 71, 799]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[786, [-912, -799, -770, 281, 479, 613, 779, 786]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "igual_ao_ultimo",
+   "args": "[509, [-523, -276, -198, -114, 509]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-626, (-626, -429, 411, 635)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "presente",
+   "args": "[580, (-968, -768, 302, 518, 580, 594, 701)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "presente",
+   "args": "[65, [-855, -755, -658, -591, -398, -375, -65, 65, 622, 727, 799, 919]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-196, [-540, -393, -196, 467, 882]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-772, [-772, 451, 726, 791]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "presente",
+   "args": "[710, (-936, -863, -850, -788, -583, -358, -311, 169, 221, 399, 710, 921)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-671, (-871, -824, -773, -671, -532, -176, -98, -18, 87, 367, 622, 688, 765, 878)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-123, (-653, -246, -123, -59, 319, 355, 379, 794, 851)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "presente",
+   "args": "[515, [-608, -212, 98, 195, 262, 300, 432, 515, 689, 828, 859]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "presente",
+   "args": "[778, [-770, -707, -201, -150, 31, 171, 236, 269, 622, 719, 778, 938]]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "presente",
+   "args": "[169, [-899, -781, -463, 169, 449, 659]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-809, [-839, -809, -716, -699, 368, 917]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-140, (-962, -732, -602, -140, 205, 919)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "presente",
+   "args": "[717, (-432, -377, -260, -41, 0, 366, 450, 717, 840)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "presente",
+   "args": "[48, [-500, 48]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-694, [-970, -874, -695, -694, -674, 26, 86, 236, 339, 575, 611, 871, 959]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-599, (-964, -797, -737, -599, -136, -19, 720, 744, 899, 908, 926)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-413, (-413, -341, -69)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "presente",
+   "args": "[677, [-536, -519, -144, -70, -63, 22, 103, 136, 187, 585, 601, 677, 845]]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "presente",
+   "args": "[-361, [-656, -528, -361, -350, -229, -197, 8, 414, 426, 450, 660, 671, 681, 871]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-449, (-923, -800, -498, -95, -68, 73, 78, 134, 231, 393, 473, 639, 654, 726)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-94, (-148, 189, 229, 973)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-802, (-925, -662, -634, -633, -442, -286, -206, -88, 84, 134, 444, 634, 829)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[681, (663, 900)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[316, (-974, -936, -741, -500, -245, -83, 113, 498, 606, 658, 659, 754, 865, 982)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[582, [-593, -280, -219, -218, -70, 506, 511, 633, 702, 975, 994]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-905, (-912, -824, -663, -533, -395, -120, 180, 329, 337, 420, 754)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[479, (-750, -688, -529, -257, -98, 173, 408, 611, 720)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-394, [-585, -537, -436, -429, -355, -274, -272, -136, 122, 258, 549, 608, 679, 758, 910]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[512, [-877, -352, -182, 319, 779, 956]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[112, (-360, 123)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-482, [-928, -840, -835, -618, -467, -439, -405, -311, -202, -200, -81, 135, 671]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[476, [-990, -798, -766, -270, -236, -60, -50, -31, -12, 482, 484, 623, 719, 765]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-356, [-875, -665, -485, -400, -267, -203, -59, 163, 454, 580]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-895, [-1000, -992, -865, -789, -730, -559, -474, -205, -161, 200, 232, 284, 534, 948]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-201, [-997, -674, -638, 14, 105, 452, 528]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[450, [-957, -931, -146, 525, 592, 767]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[386, [-125, 153, 651]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[-162, [-778, -650, -635, -568, -74, 163, 192, 286, 466]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "ausente_no_meio",
+   "args": "[619, [-884, -720, -509, -308, 452, 462, 538, 711, 752, 790, 837, 937, 988]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-473, (-473,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[145, [146]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-168, (-168,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-891, (-892,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[762, (763,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-427, [-427]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-15, (-16,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-10, (-10,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-456, [-456]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[620, [619]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[943, (943,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[360, [359]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-174, [-174]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-105, [-106]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[711, [712]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-964, (-963,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[-599, (-598,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[402, (402,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[89, (89,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "um_elemento",
+   "args": "[209, (208,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[138, (459,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[650, (-695, -687, -427, -396, -362, -331, -173, -96, 347, 420)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-402, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-991, [-885, -872, -706, -616, -232, -88, 151, 152, 537, 827, 856, 928]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-241, [-744, -578, -118, 19, 522, 995]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-21, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-219, [332]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-160, (-773, -451, -322, -228, 65, 893)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[185, (-949, 144)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[59, (-795, -266, -203, -129, -86, 141, 413)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-189, (-902, -824, -726, -690, -679, -548, -523, -472, -335, -310, 200, 398)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-544, (-654, -535, -354, -252, 438, 616, 666, 716, 916, 938, 982)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[493, [-928, -839, -723, -694, -90, 55, 372, 423, 728]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-308, (323, 977)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[305, (-948, -830, -63, -8, 593, 600, 695)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[64, (-242, -118, -95, 212, 235, 353, 432, 655)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-779, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-394, (-901, -801, -746, -721, -515, -325, 170, 179, 628, 641)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-430, (-358, 387, 422, 764)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-812, (-288, -210, -152, 111, 152, 307, 534, 604)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-490, [-922, -794, -713, -475, -458, -353, 8, 132, 275, 299, 436, 573, 622, 704]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-125, (-827, -730, -250, -104, 353, 452, 556, 630, 696, 720)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-258, (-562, -131, -113, 3, 218, 302, 528, 638, 688, 723, 966)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[814, [-915, -882, -837, -825, -572, -195, -10, 67, 225, 636, 648, 655, 817, 889]]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-794, (-914, -542, -480, -449, -304, -29, 6, 30, 328, 431, 583, 868, 884, 909, 928)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-934, (-653, -603, -347, -312, -162, -159, 42, 146, 202, 224, 257, 383, 461, 625)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-136, (-983, -910, -784, -758, -331, -240, 164, 276, 354, 453, 467)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-697, (-802, -197, -44, 79, 138, 174, 307, 435, 450, 501, 707, 868, 884, 965)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-88, [-436, -356, -256, 464]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[111, [-723, -233, 201, 951]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[172, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-178, [-634, 12, 378, 402, 572, 591]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[31, [-853, -772, -653, -269, -192, -152, 27, 317, 324, 555, 662, 710, 776]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[187, (-959, -922, -850, -632, -601, -533, -390, -156, 58, 222, 237, 294, 562, 782)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[680, [-842, -323, 671, 925]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[399, (-985, -934, -763, -743, -288, -273, 385, 476)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-751, [-980, -973, -948, -517, -29, 194, 237, 308, 597, 745, 772, 906]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-468, [-486, -108, 397, 726]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[976, (-917, -660, -466, -421, -267, -211, -134, -18, 116, 239, 286, 790, 853)]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-970, [-633, -606, -570, -565, -493, -412, -399, -372, -241, -219, 53, 543, 708, 998]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-144, [-815, -449, -79, -69, -65, 37, 78, 336, 390, 399, 416]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-636, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[770, (-383, 41, 128, 557, 840)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[343, (103, 181, 362, 471, 721, 915)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[572, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[818, (-999, -642, -638, -625, -611, -71, -25, 115, 241, 327, 913)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[318, [-976, -499, -364, -88, 57, 302, 408, 426, 495, 510, 534, 741, 894, 958]]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-368, (-598,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-24, [-996, -802, -195, 385]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[101, [-998, -956, -945, -766, -555, 148, 614]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[567, [-867, -818, -791, -607, 27, 134, 406, 469, 514, 573, 836, 979, 983]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-836, (-425, -373, -268, -43, 79, 163, 330, 847)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-623, (65, 335, 982)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-541, (-719, -674, -568, -264, -79, -20, 35, 218, 818, 910)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[194, [-511, 130, 365, 395, 417, 858, 930]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[234, (-863, -812, -576, -174, 84, 159, 585, 643, 798, 948)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-233, [-966, -947, 15, 342, 512, 698, 992]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-768, [-944, -297, 218, 676, 998]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[873, (-949, -727, -631, -629, 261, 353)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[264, [-918, 60]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-594, (-998, -919, -829, -461, -280, -53, 182, 454, 482, 720, 847, 855, 952)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-933, (-470, -194, -122)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[189, [-644, -414, -129, 31, 158, 227, 232, 239, 304, 373, 684, 800]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-409, [-829, -610, -380, -155, 1, 37, 91, 332, 369, 407, 933, 982]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[871, (-697, -270, 315, 347, 419, 472, 554, 596, 647, 702, 794)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[918, (-763, -632, -579, -198, 53, 134, 232, 302, 432, 468, 622)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-276, [-865, -749, -662, -644, -395, 871]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[688, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-749, (-772, -430, -388, -344, -250, -104, -41, 270, 495, 583, 776, 997)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[881, (-922, -122, 899, 919)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[659, [-973, 203]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[694, [-690, -623]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-467, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-102, (-854, -823, -755, -562, -560, -269, -186, 617, 635)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-668, (-955, -522, -356, -331, 198, 354, 366, 449, 587, 725, 740, 989)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[924, (-907, -816, -380, -280, 300, 374, 743, 909, 982)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-39, [-731, 61, 84, 541, 648, 767, 777, 896]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[699, (-780, -755, -429, -255, -33, 145, 364, 378, 589, 667, 834)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-711, [-986, -904, -683, -565, -509, -309, 840]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[884, (-837, -772, -556, -545, -478, -458, -432, -414, -168, 10, 180, 254, 487, 833)]",
+   "esperado": "14"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-92, [-586, -468, 222, 556]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[692, [-812, -635, -613, -471, -279, 333, 400, 858]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-335, [-987, 46, 447, 657, 923]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-397, [-739, -712, 97, 278, 286, 650, 655, 672, 847, 986]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-329, [-182, 223, 723, 948]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[318, (-835, -785, -518, -445, -424, 61, 126, 287, 518, 553, 605, 700, 882, 953, 972)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-17, (-995, -918, -876, -748, -206, -96, -72, 139, 236, 491, 628, 810, 880)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-326, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[538, (-834, -532, -401, -243, -194, -171, 582, 750, 838)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[4, (-951, -893, -834, -515, -479, -452, -166, 198, 310, 509, 897, 995)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[641, [-908, -303, -117]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-923, [-18, 191, 245, 337, 344, 383, 509, 629, 866, 881]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[25, [-606, -197, -168, 545, 723, 791, 942]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[694, [-844, -349, -345, -84]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-29, [-436]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-449, [386]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[434, (-928, -838, -626, 63, 107, 776, 974)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-816, (-283, 26, 650)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[374, (-458, -373)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[911, [-926, -851, -750, -341, -298, 350, 351, 407, 509, 553, 715, 849]]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[214, [-470, -463, -369, 60, 178, 436, 694, 774]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-820, [-227, 528, 806, 871]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[519, (-685, -519, -417, -368, -213, 171, 712, 729, 849)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-261, (-983, -895, -846, -755, -370, -262, -257, -211, -169, -136, -126, 1, 244, 391, 430)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[830, [-495, 385, 611]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-290, [-836, -571, -462, 771]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[695, [-834, -718, -602, -339, -181, -172, -118, 232, 349, 386, 707, 738, 884]]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[56, (-658, -388, -361, -210, 118, 403, 411, 427, 686, 854)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-859, (-844, -692, -688, -516, -507, -373, -237, -182, -61, -54, 140, 173, 376, 626, 819)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-156, [-837, -667, -307, -85, 190, 362, 384, 660]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-660, (-6, 191, 208, 315, 372, 411)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-250, (-82,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-327, (-997, -648, -469, -113, -97, -57, 38, 411, 419, 761, 765)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-910, [-663, -625, -477, -427, 147, 868]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[588, [-913, -644, 601, 844, 856]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[855, [-915, -867, -751, -300, -183, -162, 327, 380, 549, 592, 621, 738, 776, 919]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[723, [-860, -811, 102, 365, 592]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-52, (-882, -479, -474, -164, -145, -131, 298)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[406, (-878, -788, -761, 193, 504, 743, 794)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-399, [-773, -149, 143, 288, 746, 809, 848]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[803, [-845, -813, -710, -558, -222, -221, -214, -133, 33, 299, 521, 585, 731, 787, 854]]",
+   "esperado": "14"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[543, [-244, 81, 371, 475, 612, 698]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[527, [-974, -961, -831, -773, -458, -271, -169, -167, 483, 536, 709, 939]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[122, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-588, [-960, 75, 710, 942]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[485, (-812, -627, -527, -331, -9, 9, 48, 160, 180, 353, 391, 942)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[77, (-917, -893, -886, -624, -618, -365, -264, 226, 322, 323, 336, 422, 799, 801)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[853, [-966, -552, -404, -221, -85, -82, -52, -49, -19, 195, 282, 462, 494]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-922, (-693, -623, -389, 40, 188, 363, 554, 686, 898, 899)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-967, (-890, -798, -797, -527, -477, -316, -194, -136, -53, 177, 283, 405, 504, 841, 965)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[509, (-957, -952, -735, -649, -359, -242, -20, 24, 780)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[410, (-969, -595, -575, -304, -196, -23, 327, 416, 529, 533, 820)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[660, (-563, -403, -155, -108, 161, 182, 278, 387)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-250, (-741, -711, -363, -306, -47, 309, 512, 597, 721)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-605, [-616, -393, -343, -169, -150, -147, 205, 241, 253]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-439, [-977, -765, -737, -661, -292, -192, -131, 442, 583, 833, 977]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[338, (-959, -461, -437, -391, -293, -86, 126, 347, 484, 536, 561, 857, 877, 923)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-951, [-996, -899, -577, -437, -427, -277, -266, -31, 28, 512, 551, 562, 770, 815, 852]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[525, (-891, -787, -638)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-190, (-623, -141, -60, 310, 744, 786)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[997, (-630,)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-726, (-921, -847, -782, -763, -648, -430, -128, -25, 72, 77, 81, 94, 196, 217, 316)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[968, [-790, -721, -470, -287, -147, -73, -52, 122, 295, 338, 458, 837, 876]]",
+   "esperado": "13"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-803, (-514, -477, -212, 279, 412, 418)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[525, [-573, -269, -176, 265]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[315, (-986, -572, -556, -261, -76, 27, 85, 504, 690, 811, 836, 907, 952)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[119, (-861, -251, 82, 569)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[191, [-985, -981, -837, -806, -649, -639, -607, -602, -572, 277, 364, 469]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-100, [-912, -876, -859, -147, -12, 457, 722, 809, 836, 854]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-702, (-519, -314, 196, 360)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[403, (-686, -650, -594, -300, -249, -106, 280, 453, 917, 971)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[838, (-731, -612, -609, -436, -430, -279, 503, 650, 774)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-149, [-799, -584, -569, -506, -451, 12, 655, 751, 785]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[804, (-949, -935, -692, 116, 179, 572, 676, 759, 785, 827)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[682, [-828, 399, 730]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-84, [-690, -671, -661, -570, -437, -412, -221, 86, 88, 121, 317, 609]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-638, [-988, -382, -31, 74, 312, 457, 630, 667, 673, 705, 733, 899]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[671, [-849, -430, -309, 40, 221]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-757, [-747, -332, 30]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[313, (-995, -930, -918, -804, -694, -320, -55, 39, 91, 291, 379, 614, 729, 959)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[566, [-788, -502, -180, 244, 249, 254, 259, 772]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[371, [-965, -524, -378, 81, 239, 463, 805, 966]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[707, [-196, -53, 170, 185, 284, 293, 372, 645, 752, 937, 969]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[316, [-988, -348, -238, -215, 486, 569, 775]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[388, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[58, [-880, -608, -522, -189, 148, 471, 576]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[435, (-917, -849, -685, -615, 196, 999)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[211, [-531, -381, 163, 616, 927]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-997, (-948, -940, -411, -393, -232, 6, 215, 406, 682, 706, 709)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-717, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[378, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-921, (-909, -804, -584, -487, 267, 753)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[87, (-480, -241, 450, 737, 811, 980)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-856, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[294, (-538, -448, -248, 87, 207, 240, 283, 405, 465, 539, 572, 706, 843, 905)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-262, [-886, -833, -640, -92, -32, 48, 99, 220, 337, 652, 662, 716, 785]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[845, (-992, -653, -151, -4, 11, 159, 332, 505, 599, 749, 774)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-370, [-845]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-770, [-973, -780, -698, -573, 231, 346, 784]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-809, (-700, -692, -322, -321, -314, -267, -215, 263, 779, 827, 942)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[781, [-778, -661, -291, -247, -122, 161, 277, 289, 351, 424, 493, 526, 856]]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-793, [-968, -947, -831, -785, -130, -78, -62, -18, 220, 341, 507, 521, 671, 884]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-653, (-980, -472, -322, -256, 99, 256, 639, 764, 979)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-723, (-694, 353, 615)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[860, (-98, 839, 972)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[119, [-997, -975, -852, -846, -317, -254, 69, 137, 255, 263, 317, 749, 793, 807, 837]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[121, [-527, 8]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[494, (-524, -513, -435, -303, -88, -86, 70, 444, 766, 767, 769, 774, 846, 881, 963)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[449, [-590, -542, -535, -90, 189, 239, 317, 732, 838]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-260, (-856, -722, -545, -355, -161, 14, 37, 47, 226, 274, 313, 320, 795)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-547, [-858, -563, -534, -168, -141, 45, 117, 240, 264, 367, 377, 409, 538, 613]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-113, [-986, -651, -556, -500, -416, -316, -257, 241, 459, 536, 719, 988]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-830, [-802, -595, -563, 843]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-436, [-746, -491, -3, 128, 216, 408, 539, 811]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[948, [-976, -791, -290, -247, -201, 165, 230, 316, 418, 510, 634, 747, 868, 918]]",
+   "esperado": "14"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[781, (-452, 305, 753, 781)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-989, (-972, -812, -758, -577, -270, 85, 950)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[246, [-453, 691, 728, 865]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-48, [-943, -838, -447, -156, 57, 432, 497, 499, 552]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[9, (-847, -740, 282, 331, 499, 500, 550, 835, 860)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[148, (-801, -657, 286, 435, 750, 896)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[368, [-684, -671, -449, -408, -264, -224, -164, -7, 258, 267, 500, 804]]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-176, [-139]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-585, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[312, [-849, -680, -111, 306, 613, 664, 927]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-318, [-848, -792, -231, -203, 690, 836, 901, 939, 984]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-749, [-814, -226, 40, 264, 443, 615]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-731, (-495,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-830, (-507, -357)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-301, (-923, -670, -360, -248, -44, -38, 88, 300, 329, 664, 671, 675, 688, 853)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-875, (-933, -796, -357, 480, 879)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-573, (-851, -669, -648, -642, -448, -188, 512, 925)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-279, (-954, -871, -801, -738, -323, -310, 137, 284, 290, 628, 740, 750)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-898, [-425, -72, 361]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-615, [-994, -857, 186, 228, 759]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-503, [-917, -616]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-556, [-979, -16, 42, 165, 234, 236]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-791, (-973, -848, -610, -519, -304, 120, 355, 682, 702, 764, 869, 902, 953)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[997, (-891, -885, -817, -793, -329, 9, 204, 217, 494, 729, 817, 993)]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-181, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[122, [-637, -636, -384, 885]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[643, (-547, -530, -313, 11, 479, 642, 986)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-693, [-996, -980, -651, 197, 553, 563, 978, 980]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-905, [-815, 16, 200, 726, 831, 939]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[765, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[854, (-776, -608, -360, -287, -249, -167, -139, -123, 225, 515)]",
+   "esperado": "10"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[248, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[372, [-892, -776, -493, -459, -188, -66, -34, 155, 164, 425, 455]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-82, [-778, -529, -488, -431, -405, -347, -203, 3, 71, 295, 299, 318, 614, 685]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-237, [-204, 581, 715, 905, 977, 985]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[523, [-820, -600, -32, 69, 168, 393, 463, 586, 726]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-641, (-931, -872, -622, -425, -317, -37, -18, 29, 312, 360, 500, 515, 824, 841)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[582, [-941, -929, -646, -547, -279, -92, 464, 534, 914]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-489, [-851, -560, -419, -22, 219, 717, 734, 906, 947]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[573, (-954, -899, -736, -406, -331, -329, -323, -244, -163, -31, 147, 272, 425, 522, 964)]",
+   "esperado": "14"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-831, (-979, -26, 269, 655)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[418, (-900, -842, -805, -440, -70, -63, 453, 567, 612)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-702, [-672, -598, -296, -235, 120, 163, 346, 432, 746]]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-431, [-529, 299, 563, 778, 806]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[210, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-492, (-984, -511, -389, -115, -104, -89, -13, 227, 700, 786, 844, 896)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[466, [-740, -286, -21, 232, 301, 613, 694, 698]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[997, [-948, -938, -810, -6, 90, 124, 210, 484, 960]]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[507, (-588, -501, -464, -463, -280, -245, -81, 156, 620, 874, 923, 957)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-153, (-959, -939, -921, -790, -681, -604, -437, -287, -240, -69, 37, 142, 260, 857, 888)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-841, [-952, -520, -518, -114, 6, 57, 362, 369, 497, 853, 983]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-363, (-969, -872, 87)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[594, (-891, -729, -605, -474, -435, -322, -269, 22, 31, 59, 127, 522, 650)]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[921, (-568, -350, -229, -85, 22, 500)]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-889, [-923, -832, -566, -523, 11, 182, 382, 966]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-635, (-136,)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-123, (-982, -889, -732, -475, -393)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[885, [-371, -291, -247, -46, 680, 818]]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[617, (-889, -419, -311, -218, 21, 735, 796)]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-666, [-972, -734, -668, -420, -354, -248, -79, 107, 424, 486, 506, 722, 810, 821, 861]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[134, (-977, -663, -386, -92, 296)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-864, (209, 611)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[124, [-994, -966, -755, -733, -511, -389, -385, 572, 600, 670, 728, 767, 810, 814, 873]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[609, [-498, -431, -417, -16, 69, 113, 328]]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-659, [-978, -937, -744, -439, 182, 788]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[507, (-938, -885, -873, -391, -359, -311, -303, 433, 705, 944)]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[826, [67, 243, 667]]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[852, [-320, -208, -130, 50, 424, 539]]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[425, [-883, -855, 1, 228, 235, 283, 439]]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[598, [-964, -913, -844, -598, -569, -450, 73, 326, 918]]",
+   "esperado": "8"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[719, (-394, -355, 90)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[897, (-654, -322)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-907, [-994, -596, -468, -460, -143, 23, 326, 410, 555, 607, 623, 818, 975]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-107, [-932, -128, -49, 57, 245, 357, 467, 764, 800]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[370, (-473, 629)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-671, [-699, -656, -341, -266, -103, -81, 94, 356, 530, 580, 708, 867, 898, 911]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-637, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[444, (-995, -796, -656, -254, 460, 608, 697, 848)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-678, (-955, -944, -934, -532, -288, -184, 44, 257, 299, 555, 617, 997)]",
+   "esperado": "3"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[504, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[931, (-585, -332, -48, 56, 533, 592, 792)]",
+   "esperado": "7"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-301, (-846, -40, 172, 396, 567, 742)]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-981, (-702, 918)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[365, [-941, -686, -599, 215, 356, 464, 574, 585, 590, 648, 654]]",
+   "esperado": "5"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-373, (-916, -631, -204, -48, 231, 386, 496, 556, 587, 682, 713, 723, 789, 798)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-675, [-910, -896, -796, -695, -658, -638, -472, -438, -394, -306, -55, 3, 675, 846]]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[547, (-944, -936, -785, -600, -594, -573, -171, 113, 210, 294, 309, 368, 650, 841)]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[455, (-839, -739, -510, -114, 652, 940, 960)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-807, [-943, -712, -528, -376, -247, -224, -179, -46, 455, 571, 639, 646]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-741, [-915, -780, -732, -650, -248, -93, -87, -24, -22, 405, 469, 486]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[945, (-747, -660, -643, -223, -2, 89, 678, 759, 891)]",
+   "esperado": "9"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[600, (-933, -908, -640, -225, -100, 32, 66, 185, 278, 305, 361, 470, 720, 755, 816)]",
+   "esperado": "12"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[227, [-978, -808, -792, -674, -364, -139, 765, 859]]",
+   "esperado": "6"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-938, (-763, -224)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[340, [-777, 445, 501, 592, 726, 951]]",
+   "esperado": "1"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-137, [-404, -367, -32]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[350, (-446, -358, -176, 331, 394, 440, 673)]",
+   "esperado": "4"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-625, (254, 525)]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-303, []]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[132, (-677, -168, 664, 975)]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-563, ()]",
+   "esperado": "0"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[871, (-972, -952, -737, -642, -488, 105, 133, 194, 274, 717, 770, 943)]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-35, [-503, -226, 51, 206, 253, 304, 344, 497, 571, 631, 654, 891, 965]]",
+   "esperado": "2"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[347, [-961, -938, -762, -736, -283, -247, -74, -10, 30, 108, 136, 411, 519, 976]]",
+   "esperado": "11"
+  },
+  {
+   "categoria": "aleatoria",
+   "args": "[-296, (-713, -659, -493, -440, -189, 817, 933, 935)]",
+   "esperado": "4"
+  }
+ ]
+}

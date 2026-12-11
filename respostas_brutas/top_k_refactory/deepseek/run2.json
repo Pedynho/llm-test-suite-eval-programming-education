@@ -1,0 +1,46 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "parametros": {},
+  "modelo_id_solicitado": "deepseek-chat",
+  "resposta": {
+    "id": "c2ddbfd0-8f9a-499b-bdf5-1cd2efa36703",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```python\nimport pytest\nfrom codigo.alvo import top_k\n\n\ndef test_top_k_basic_example():\n    assert top_k([3, 1, 4, 1, 5, 9, 2, 6], 3) == [9, 6, 5]\n\n\ndef test_top_k_all_elements():\n    assert top_k([5, 2, 8, 1], 4) == [8, 5, 2, 1]\n\n\ndef test_top_k_k_equals_one():\n    assert top_k([10, 20, 30, 40], 1) == [40]\n\n\ndef test_top_k_with_duplicates():\n    assert top_k([7, 7, 7, 3, 3, 1], 4) == [7, 7, 7, 3]\n\n\ndef test_top_k_with_negatives():\n    assert top_k([-5, -1, -10, 0, -3], 3) == [0, -1, -3]\n\n\ndef test_top_k_single_element_list():\n    assert top_k([42], 1) == [42]\n\n\ndef test_top_k_already_sorted_ascending():\n    assert top_k([1, 2, 3, 4, 5], 2) == [5, 4]\n\n\ndef test_top_k_already_sorted_descending():\n    assert top_k([9, 8, 7, 6, 5], 3) == [9, 8, 7]\n\n\ndef test_top_k_all_equal_values():\n    assert top_k([4, 4, 4, 4], 2) == [4, 4]\n\n\ndef test_top_k_large_values():\n    assert top_k([10**18, 5, 10**18 - 1, 3], 2) == [10**18, 10**18 - 1]\n\n\ndef test_top_k_returns_list():\n    result = top_k([1, 2, 3], 2)\n    assert isinstance(result, list)\n\n\ndef test_top_k_returns_correct_length():\n    assert len(top_k([5, 3, 8, 1, 9, 2], 4)) == 4\n\n\ndef test_top_k_descending_order():\n    result = top_k([15, 3, 22, 8, 1, 19], 4)\n    assert result == sorted(result, reverse=True)\n\n\ndef test_top_k_does_not_modify_original_list_contents_after_copy():\n    original = [5, 1, 9, 3, 7]\n    copy = original.copy()\n    top_k(copy, 3)\n    # reference implementation mutates its input; here we only check our original\n    assert original == [5, 1, 9, 3, 7]\n\n\ndef test_top_k_result_matches_sorted_top_values():\n    lst = [12, 45, 7, 45, 23, 89, 1, 56, 34, 90, 2]\n    k = 5\n    expected = sorted(lst, reverse=True)[:k]\n    lst_copy = lst.copy()\n    assert top_k(lst_copy, k) == expected\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1794836358,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 702,
+      "prompt_tokens": 265,
+      "total_tokens": 967,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 128,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 137
+    }
+  }
+}

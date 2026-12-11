@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sorting Tuples\nCan we sort items other than integers? For this question, you will be sorting tuples! We represent a person using a tuple (<gender>, <age>). Given a list of people, write a function sort_age that sorts the people and return a list in an order such that the older people are at the front of the list. An example of the list of people is [(\"M\", 23), (\"F\", 19), (\"M\", 30)]. The sorted list would look like [(\"M\", 30), (\"M\", 23), (\"F\", 19)]. You may assume that no two members in the list of people are of the same age.\n\nAssinatura: `def sort_age(lst)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef sort_age(lst):\n    for i in range(0, len(lst)-1):\n        for j in range(i+1, len(lst)):\n            if lst[i][1] < lst[j][1]:\n                tmp = lst[i]\n                lst[i] = lst[j]\n                lst[j] = tmp\n    return lst\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZTG8yMCWjkmFckzSeyL",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQSqQgKEAgUGAI4AUIIdGhpbmtpbmcSDN+am8Bjr5L8+dwxeBoModUYWWhy7M7eXrzmIjDSB/O6fxy1cSemWRXAqsOP9t5DHoul5YS+6gD67SAAjsv6HN6HdBQ7wx+hfi7xptAqxgemSKs5g+fENBkIDn851ywrxCbOmwJ7xVsuqQeOCoH+rHXhtmTgtW8oKtQbzjwT/Ujtj8Q1uqEDE1MAOlSFGEeyW1gucxlAo9w4AEev449kC4uI4E0aYhMRTStPqWfYJfC0FSQhfJK2uTFlqIkVm4RjOSqj0Zx6ri3ERaMgyPAoePvXDEe/jHy4CrdGksqY53xgHzOW5nrudVZGiLNi7sA/ZzUpHzz/uYLC2fxzDqZWyyaBOuQxY8JrpYLhrF/7JEXv7vUbXZComz4dW21SkhUj36Jk7bGVd+FYuxVshVuHknOvMKt+USrvKU5KGA5vqa/4cjuUoDa0/uS3b8fwEdpfr5WAXBP5SGSJYuA2YsOl4p5K8EBcQ2jjB5c50TygbU1xAin4BLxRvSvLLOZMG9CmdlwFG7jr8M3RH1TVTlUNFwWJlLcqfiJGse/A8raSSDTPYEV4aRkUvwGeUKqzcokDh1mLSJu94nrKNvHPtT1wkdCVMObEKXkP1oHvGWAFTcVEwXP2fFEK+qKJUJUDqaMbKgLfSOYHdeSLFgXCyV0AWtvtRq8ju9RBfXPWpvKqpErkeLeOkmwpkaPW0rVbouHYjzlaGRQUpsVeBVYQZm2B8WHOV/Gfsmu0Yqu9bDtBSNnrWv4SwL6wP4l9PtFv51aerSxLVuXQMiM0OVcNadIdlW+K0gfPgj66jK6UEXhigtnwwZwETc0CoyjJ7IGsF74eRzBRtVvVmczsJltFPO1eXPc7oLl1095SPgSTFF3FGqO19ob9LUMNt/nWQjtqnmmbytvldJD/HzdGfZo2hKqo6dRCBzjA7ryzgzlufrXE+Zpm3e7+pPmwjqJwDRz0Q0GKK0a4msnUly+rxduL36V8sXOpqQKi04IznvjHBAJ7clSd/IwaJRgMJZHLzoYIkkxBgT/v94c4VCFanXG45TvAhS0ZcbBMFhIxU7leitd/xMEXJieaRp5WuJOIbff0kxJKN0aI2K6pzD6bHHqa91Aay/C16Aib++3EquEDNO8PqlpiFYI066+xjAbk00oAsjqo/J+n1BE1oDOFnlgNYlLNfwy8G4PMNqngV5cl66lZ1kb9mdjxv0Q4Vv04B3OvpoRvc4gBqqg7eoUI9lUI6WylR9yJVBkEyqTPEczGT6qRDdoXIwohWIr56kkSGaYfL4GRvzZcf09EldzOpRYXoWjBMdH9CI0Xr3hlEBS7H35mgxaC3ctORbuxWgzGby+k88c/Ib7+uCj5WrGaZvxrNMndG+EuFh0yBUOdlO9oVUUyWKjGaVZ7OtMYAQ==",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport random\n\nimport pytest\n\nfrom codigo.alvo import sort_age\n\n\ndef _esperado(lst):\n    return sorted(lst, key=lambda p: p[1], reverse=True)\n\n\ndef test_exemplo_do_enunciado():\n    pessoas = [(\"M\", 23), (\"F\", 19), (\"M\", 30)]\n    assert sort_age(list(pessoas)) == [(\"M\", 30), (\"M\", 23), (\"F\", 19)]\n\n\ndef test_lista_vazia_retorna_lista_vazia():\n    assert sort_age([]) == []\n\n\ndef test_lista_com_um_elemento():\n    assert sort_age([(\"F\", 42)]) == [(\"F\", 42)]\n\n\ndef test_dois_elementos_ja_ordenados():\n    assert sort_age([(\"M\", 50), (\"F\", 20)]) == [(\"M\", 50), (\"F\", 20)]\n\n\ndef test_dois_elementos_fora_de_ordem():\n    assert sort_age([(\"F\", 20), (\"M\", 50)]) == [(\"M\", 50), (\"F\", 20)]\n\n\ndef test_lista_ja_ordenada_decrescente_permanece_igual():\n    pessoas = [(\"M\", 90), (\"F\", 70), (\"M\", 50), (\"F\", 30), (\"M\", 10)]\n    assert sort_age(list(pessoas)) == pessoas\n\n\ndef test_lista_em_ordem_crescente_e_invertida():\n    pessoas = [(\"M\", 10), (\"F\", 30), (\"M\", 50), (\"F\", 70), (\"M\", 90)]\n    assert sort_age(list(pessoas)) == [\n        (\"M\", 90),\n        (\"F\", 70),\n        (\"M\", 50),\n        (\"F\", 30),\n        (\"M\", 10),\n    ]\n\n\ndef test_ordena_por_idade_e_nao_por_genero():\n    pessoas = [(\"F\", 5), (\"M\", 1), (\"F\", 3), (\"M\", 4), (\"F\", 2)]\n    assert sort_age(list(pessoas)) == [\n        (\"F\", 5),\n        (\"M\", 4),\n        (\"F\", 3),\n        (\"F\", 2),\n        (\"M\", 1),\n    ]\n\n\ndef test_genero_acompanha_a_idade_correspondente():\n    pessoas = [(\"F\", 25), (\"M\", 60), (\"F\", 40)]\n    resultado = sort_age(list(pessoas))\n    assert resultado == [(\"M\", 60), (\"F\", 40), (\"F\", 25)]\n\n\ndef test_todos_do_mesmo_genero():\n    pessoas = [(\"M\", 33), (\"M\", 12), (\"M\", 78), (\"M\", 45)]\n    assert sort_age(list(pessoas)) == [(\"M\", 78), (\"M\", 45), (\"M\", 33), (\"M\", 12)]\n\n\ndef test_idade_zero_e_idades_grandes():\n    pessoas = [(\"F\", 0), (\"M\", 120), (\"F\", 1), (\"M\", 99)]\n    assert sort_age(list(pessoas)) == [(\"M\", 120), (\"M\", 99), (\"F\", 1), (\"F\", 0)]\n\n\ndef test_resultado_contem_os_mesmos_elementos():\n    pessoas = [(\"M\", 23), (\"F\", 19), (\"M\", 30), (\"F\", 45), (\"M\", 8)]\n    resultado = sort_age(list(pessoas))\n    assert len(resultado) == len(pessoas)\n    assert sorted(resultado) == sorted(pessoas)\n\n\ndef test_retorna_uma_lista():\n    resultado = sort_age([(\"M\", 23), (\"F\", 19)])\n    assert isinstance(resultado, list)\n\n\ndef test_elementos_retornados_sao_tuplas():\n    resultado = sort_age([(\"M\", 23), (\"F\", 19), (\"M\", 30)])\n    for item in resultado:\n        assert isinstance(item, tuple)\n\n\n@pytest.mark.parametrize(\"semente\", [1, 2, 3, 4, 5])\ndef test_listas_aleatorias(semente):\n    rng = random.Random(semente)\n    n = rng.randint(2, 30)\n    idades = rng.sample(range(0, 150), n)\n    pessoas = [(rng.choice([\"M\", \"F\"]), idade) for idade in idades]\n    esperado = _esperado(pessoas)\n    assert sort_age(list(pessoas)) == esperado\n\n\ndef test_lista_grande():\n    rng = random.Random(123)\n    idades = rng.sample(range(0, 1000), 200)\n    pessoas = [(rng.choice([\"M\", \"F\"]), idade) for idade in idades]\n    esperado = _esperado(pessoas)\n    assert sort_age(list(pessoas)) == esperado\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 548,
+      "output_tokens": 1690,
+      "output_tokens_details": {
+        "thinking_tokens": 151
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

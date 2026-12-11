@@ -1,0 +1,46 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Sorting Tuples\nCan we sort items other than integers? For this question, you will be sorting tuples! We represent a person using a tuple (<gender>, <age>). Given a list of people, write a function sort_age that sorts the people and return a list in an order such that the older people are at the front of the list. An example of the list of people is [(\"M\", 23), (\"F\", 19), (\"M\", 30)]. The sorted list would look like [(\"M\", 30), (\"M\", 23), (\"F\", 19)]. You may assume that no two members in the list of people are of the same age.\n\nAssinatura: `def sort_age(lst)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef sort_age(lst):\n    for i in range(0, len(lst)-1):\n        for j in range(i+1, len(lst)):\n            if lst[i][1] < lst[j][1]:\n                tmp = lst[i]\n                lst[i] = lst[j]\n                lst[j] = tmp\n    return lst\n\n```\n",
+  "parametros": {},
+  "modelo_id_solicitado": "deepseek-chat",
+  "resposta": {
+    "id": "5efaebf3-e838-42da-8432-6ce10d0c95d5",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```python\nimport pytest\nfrom codigo.alvo import sort_age\n\n\ndef test_single_person():\n    assert sort_age([(\"M\", 25)]) == [(\"M\", 25)]\n\n\ndef test_example_from_statement():\n    assert sort_age([(\"M\", 23), (\"F\", 19), (\"M\", 30)]) == [\n        (\"M\", 30),\n        (\"M\", 23),\n        (\"F\", 19),\n    ]\n\n\ndef test_already_sorted_descending():\n    lst = [(\"M\", 40), (\"F\", 35), (\"M\", 20)]\n    assert sort_age(lst) == [(\"M\", 40), (\"F\", 35), (\"M\", 20)]\n\n\ndef test_already_sorted_ascending():\n    lst = [(\"F\", 18), (\"M\", 22), (\"F\", 30)]\n    assert sort_age(lst) == [(\"F\", 30), (\"M\", 22), (\"F\", 18)]\n\n\ndef test_two_people():\n    assert sort_age([(\"F\", 20), (\"M\", 25)]) == [(\"M\", 25), (\"F\", 20)]\n\n\ndef test_many_people():\n    lst = [(\"M\", 23), (\"F\", 19), (\"M\", 30), (\"F\", 45), (\"M\", 12), (\"F\", 60)]\n    expected = [(\"F\", 60), (\"F\", 45), (\"M\", 30), (\"M\", 23), (\"F\", 19), (\"M\", 12)]\n    assert sort_age(lst) == expected\n\n\ndef test_returns_list():\n    result = sort_age([(\"M\", 23), (\"F\", 19)])\n    assert isinstance(result, list)\n\n\ndef test_all_females():\n    lst = [(\"F\", 10), (\"F\", 30), (\"F\", 20)]\n    assert sort_age(lst) == [(\"F\", 30), (\"F\", 20), (\"F\", 10)]\n\n\ndef test_all_males():\n    lst = [(\"M\", 10), (\"M\", 30), (\"M\", 20)]\n    assert sort_age(lst) == [(\"M\", 30), (\"M\", 20), (\"M\", 10)]\n\n\ndef test_preserves_tuples():\n    result = sort_age([(\"M\", 23), (\"F\", 19), (\"M\", 30)])\n    for person in result:\n        assert isinstance(person, tuple)\n        assert len(person) == 2\n        assert isinstance(person[0], str)\n        assert isinstance(person[1], int)\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796057344,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 569,
+      "prompt_tokens": 381,
+      "total_tokens": 950,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 128,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 253
+    }
+  }
+}

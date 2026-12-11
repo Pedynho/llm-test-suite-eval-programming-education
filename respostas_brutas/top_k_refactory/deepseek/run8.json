@@ -1,0 +1,46 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "parametros": {},
+  "modelo_id_solicitado": "deepseek-chat",
+  "resposta": {
+    "id": "41428af4-4116-4148-92b0-005b6b546aa3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```python\nimport pytest\nfrom codigo.alvo import top_k\n\n\ndef test_top_k_basic_example():\n    assert top_k([5, 1, 9, 3, 7], 3) == [9, 7, 5]\n\n\ndef test_top_k_k_equals_one():\n    assert top_k([4, 8, 2, 10, 6], 1) == [10]\n\n\ndef test_top_k_k_equals_length():\n    assert top_k([3, 1, 2], 3) == [3, 2, 1]\n\n\ndef test_top_k_already_sorted_descending():\n    assert top_k([9, 7, 5, 3, 1], 3) == [9, 7, 5]\n\n\ndef test_top_k_already_sorted_ascending():\n    assert top_k([1, 3, 5, 7, 9], 4) == [9, 7, 5, 3]\n\n\ndef test_top_k_with_duplicates():\n    assert top_k([5, 5, 5, 1, 1], 3) == [5, 5, 5]\n\n\ndef test_top_k_with_duplicates_and_k_below_count():\n    assert top_k([2, 2, 3, 3, 1], 3) == [3, 3, 2]\n\n\ndef test_top_k_with_negatives():\n    assert top_k([-1, -5, -3, -2, -4], 2) == [-1, -2]\n\n\ndef test_top_k_mixed_signs():\n    assert top_k([-10, 5, 0, -3, 8], 3) == [8, 5, 0]\n\n\ndef test_top_k_with_zeros():\n    assert top_k([0, 0, 0, 1], 2) == [1, 0]\n\n\ndef test_top_k_single_element():\n    assert top_k([42], 1) == [42]\n\n\ndef test_top_k_returns_list():\n    result = top_k([1, 2, 3], 2)\n    assert isinstance(result, list)\n\n\ndef test_top_k_returns_sorted_descending():\n    result = top_k([4, 1, 7, 3, 9, 2, 8], 5)\n    assert result == sorted(result, reverse=True)\n\n\ndef test_top_k_does_not_use_builtin_sort():\n    import inspect\n    import codigo.alvo as mod\n    source = inspect.getsource(mod.top_k)\n    assert \".sort(\" not in source\n    assert \"sorted(\" not in source\n\n\ndef test_top_k_large_input():\n    lst = list(range(1000, 0, -1))\n    assert top_k(lst, 5) == [1000, 999, 998, 997, 996]\n```",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796057471,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 627,
+      "prompt_tokens": 265,
+      "total_tokens": 892,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 128,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 137
+    }
+  }
+}

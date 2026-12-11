@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZTTybddA58dytkQxvzc",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQS+AoKEAgUGAI4AUIIdGhpbmtpbmcSDECZw2bHj9Km+0VSgRoMO0l1Q7cLwyCpL8TBIjDthhCACitF9ZozFbk82VchIMNZjNudhq6Je4Hacq3usLSrVd2kDjfbil+47a9S4k4qlQqngwl+DphX1GByaYenQRxxoJzmpgU2D3hWTTLWrc1F7AmnfBedvN3QFwxNW9z2IVPcxYTAUYybFRINWQ2CHZjaU3u0JweL4mEPkSDPmarMVu1wFh09npeoPMGWKQowSIg5WEbyiMkv+MXaw0PV0umO+g5wmL+tSyI1dafNivEwA+pLZhcVHX3CnCcX9X4ql4o6SSKNOpSRcX7Cz/0JXasAKhJv8Wy11RVYzMIJt5cmwp7R6Ml9AhEZlx/yvfHJHt5Ys9FmM3AieYc6d/1hL0P3tyoVaCYZT7fR9Kva01FxxYucwKGegw8aLPcQMmhc5WfaziLpZMAbrC9d/Thq0ZyaeaWkWpSAJQgQk6JbvluCyCyhHHFilBFEAxpuAPOg6KSHVan+VOhesta0Y/n9tMs9NPw+0xGk3/9zVAOAeDjqTxItb/cfl2luFH9G64hKVxPd4OqkbkQVkVJtv0SuJKNAzJgPHhie1Xv7fVbtlBWoWYjJtKm7pWxXqOBWsfP3pkBq5tBw/R9UuV7ah81hKc+EqrIzzZUJEQhNuE4PF1H13/qslCw+Fvi4xtWLepiwpe/1z0aSc1Bf8+9vYWJzXIKLAHJC/IJFWiYL8xxcwxCRT/McZuvIdd6wbyJVA7nBjs+5VoerFcZ5a3+KTfURdYPiQUISGxkzE8V8iL/oUO7fq+PXsC2Q/EkgJZRX9MIsJvGw7pEEgFW+yxCOZGZ7WEbfpFe0osaHzkNsR7Pyu9driGGeIrRN3Mfqpz3b4afl+GUxpWBIWz7rlxFrKsaHDvhbl/NAaPdp4Syy1+UHymYE8HtiBjKVXqT49Jb6PjX8LhZgLFjmsbhbeqpUu1OVBLdtDeZ0hlQ/jAioiHlaKRnwkW/b5U1PA1hFVYb1QEdu8gjPH7u3uUD/u+Ny0NBFySlzj2IgpRUXTHf7UqrUDNOTBLWTtc5BokQA7hY/ZXqvbpFM/0fisiKxujbKC5YiA+gOIOX6R/001iYuHXyMWyeaBJfc502os1TZSZdbeLRmKltudCz4h7/0bDWFRBb6b93yOcusijxlUCLdilZ19H0ZxjP2dCsLXHqEUFL4ed4/d5mMilX9ZrIq3ipIlevTJjKwRNkm3YJl4486iqQjSAtJeO6n0la5Ze/AZQ8tTIH7d6CxfEISWYWpe4qWxdjv0fbsZh05rEq1DkWpix0rGD0E73wv+CSYWT3FlRM5MgI014y5YA4aXEio+UWsanx2V7GqGMF/xh89yiG08gQTb2A1SdI19SwQtdVP2L8baD5Xs30UfVw8kE/LeTkvOZe57FS9X3B99N3GdAEE6S6/D7Mv+SpKt6Cp++FyQlpYEbvb4FEucf/cj27TC8V1yt1Cb1Hpw7FG0ulazgwE9eKOFu82kIU4TT2vc71c9ZWorH7uiyGL0Dlh/Q6PeT6Azij48UFNbzHkZ+boBfYH2zbAgSzXA0pdB6KS8lD/GtbzHnTTfV/DsifcpEkZfKZe8KF81PsKsMPIMTbH43ISemikq6ZY+5kwuuWgImEXVjWhcJEA+R/luBuC40Kv/Hx9xRU3VIodaGlU/WWnJ0zcTDKDyrXjEaYJxSEx78/X5N1p4jbyMFEckHzeV85WVhol/NNvAInBMMFcxY2HxxAExuX0ETl3b/88lxQiaxYKkhytbeGguQtEfzBf/RgVK+SgttT6yj6MxjzCt35e0WQbfOG8cA+c/bequZr+NkgVDJBJix5G9tctdWqOHBgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport ast\nimport builtins\nimport inspect\nimport random\n\nimport pytest\n\nimport codigo.alvo as modulo_alvo\nfrom codigo.alvo import top_k\n\n\ndef chamar(lst, k):\n    return top_k(list(lst), k)\n\n\ndef esperado(lst, k):\n    copia = list(lst)\n    resultado = []\n    for _ in range(k):\n        m = max(copia)\n        resultado.append(m)\n        copia.remove(m)\n    return resultado\n\n\ndef test_exemplo_basico_retorna_tres_maiores_em_ordem_decrescente():\n    assert chamar([1, 5, 3, 9, 7], 3) == [9, 7, 5]\n\n\ndef test_k_igual_a_um_retorna_lista_com_o_maior_elemento():\n    assert chamar([4, 2, 8, 6], 1) == [8]\n\n\ndef test_k_igual_a_zero_retorna_lista_vazia():\n    assert chamar([3, 1, 2], 0) == []\n\n\ndef test_k_igual_ao_tamanho_retorna_lista_toda_em_ordem_decrescente():\n    assert chamar([3, 1, 4, 1, 5, 9, 2, 6], 8) == [9, 6, 5, 4, 3, 2, 1, 1]\n\n\ndef test_lista_com_um_unico_elemento():\n    assert chamar([42], 1) == [42]\n\n\ndef test_valores_duplicados_sao_mantidos_no_resultado():\n    assert chamar([5, 5, 3, 5, 1], 3) == [5, 5, 5]\n\n\ndef test_duplicados_parcialmente_incluidos():\n    assert chamar([2, 7, 7, 1, 4], 3) == [7, 7, 4]\n\n\ndef test_todos_elementos_iguais():\n    assert chamar([3, 3, 3, 3], 2) == [3, 3]\n\n\ndef test_numeros_negativos():\n    assert chamar([-5, -1, -3, -10, -2], 3) == [-1, -2, -3]\n\n\ndef test_mistura_de_negativos_positivos_e_zero():\n    assert chamar([0, -4, 7, -1, 3, 0], 4) == [7, 3, 0, 0]\n\n\ndef test_lista_ja_ordenada_crescente():\n    assert chamar([1, 2, 3, 4, 5, 6], 4) == [6, 5, 4, 3]\n\n\ndef test_lista_ja_ordenada_decrescente():\n    assert chamar([10, 8, 6, 4, 2], 2) == [10, 8]\n\n\ndef test_numeros_grandes():\n    assert chamar([10**9, -10**9, 10**12, 5], 2) == [10**12, 10**9]\n\n\ndef test_retorno_e_uma_lista():\n    resultado = chamar([3, 1, 2], 2)\n    assert isinstance(resultado, list)\n\n\ndef test_tamanho_do_resultado_igual_a_k():\n    resultado = chamar([9, 2, 5, 7, 1, 8], 4)\n    assert len(resultado) == 4\n\n\ndef test_resultado_esta_em_ordem_decrescente():\n    resultado = chamar([12, 45, 3, 67, 23, 89, 1], 5)\n    for i in range(len(resultado) - 1):\n        assert resultado[i] >= resultado[i + 1]\n\n\ndef test_listas_aleatorias_comparadas_com_resultado_esperado():\n    rng = random.Random(12345)\n    for _ in range(50):\n        n = rng.randint(1, 30)\n        lst = [rng.randint(-50, 50) for _ in range(n)]\n        k = rng.randint(0, n)\n        assert chamar(lst, k) == esperado(lst, k)\n\n\ndef test_nao_utiliza_funcao_sorted_em_tempo_de_execucao(monkeypatch):\n    def proibido(*args, **kwargs):\n        raise AssertionError(\"Uso de sorted nao e permitido\")\n\n    monkeypatch.setattr(builtins, \"sorted\", proibido)\n    assert chamar([4, 9, 1, 7, 3], 3) == [9, 7, 4]\n\n\ndef test_codigo_fonte_nao_usa_sort_nem_sorted():\n    fonte = inspect.getsource(modulo_alvo)\n    arvore = ast.parse(fonte)\n    for no in ast.walk(arvore):\n        if isinstance(no, ast.Name) and no.id == \"sorted\":\n            pytest.fail(\"Uso de sorted nao e permitido\")\n        if isinstance(no, ast.Attribute) and no.attr == \"sort\":\n            pytest.fail(\"Uso de .sort nao e permitido\")\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 409,
+      "output_tokens": 1852,
+      "output_tokens_details": {
+        "thinking_tokens": 295
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

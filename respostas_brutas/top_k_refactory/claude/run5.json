@@ -1,0 +1,48 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "parametros": {
+    "max_tokens": 16000,
+    "output_config": {
+      "effort": "medium"
+    }
+  },
+  "modelo_id_solicitado": "claude-opus-5-5",
+  "resposta": {
+    "id": "msg_011ChZTPx8U5kzd6E4WWVQYY",
+    "container": null,
+    "content": [
+      {
+        "signature": "CAQSuwkKEAgUGAI4AUIIdGhpbmtpbmcSDPQiDoVcQpGNleHgIBoMIkfOxFp753ISz5uFIjCQOaOR3sRZJcxA4pN3JrEsGH/wLLzbxA/LZ62Y0axozonFzLWSSL2+lzODYP9R7Mkq2AiEqyIIzaFTAX/AVhd5T6PHVsvHU+Gt8ITuFKmN56JpXaOTkDUceo/yUDrZUIM3cOFAZM0OvfD//vjh4FnmQ4QwqyI/B2blpj3TpKfSBryGF/3eWbsWCVXx/426AR4Xl8T6025cC2/lxHMQH0iijcMCOd2v2gLD+vsjinpqe47vzUqx47hfCLMHseG3qj0LHFsyawHCQVzbGj9BiERxEQqHUa7fo9X43aTDwU/wSaio4btFFh/t5DIBLzz0FCTHLi1DvdFtVaBXgj/8KAjiB/zhTJqG2WpEZ5hbNp5V0wNrVkH5leOrH82cgoO0NfytvHlmUXJBZvMOCVrpDf1r840JLVB/yTZzoSzjY51BvDmztKwXxS+XX1FhqzQjuRWSo+ir/pBU7KQFvkseXYkfRdkM1zv/zMRhyfDif1fqTemK8Kiw28CuzlcZX5VKIY03DGCUJd9FYpL2x1hieiL85A/r3uW2dUFhZFZrTRuX82PplJb1/rTyRpdYcI2bYdvXvV7OHVdJPUy8l5XuWsBBL/qThucZXCdbz+7CtKi0B37c8bLB/KGGJhjOKmpcjZE1hWNNWEWncuMW67z+A1VZFW4ClMSfDPrxwnEevyx4DbI8hh16Shwe5guQUyitAbOuU47XpDZbgyd9WHJhqRtnVHwq/e+eHsgO9GWQebam20ZkTUnXg9iAB1r/ge66qfi9MUVJhkP6IlOIyAl4P6AeMcL6Q4gob4kasLb7esV1u8LvZP3FNh0kU+SgcKow3Rxt7swGM2DnowNNdMwgvoNefXWfalbVkzSy5LiFUzgZflFdSWlueGLtz65zfIFGqXUn9yU9imsVc1V36X1ROnlVM8gP88Jd4nyKi0ygZKu2+J2y9+bOsHzWtznvN/9MoKswglpxpoWrO2kDXhQf1vQHoZSa7tWEapsOjPoQfsrWZAKnRRzVNW8tylHntwPSiWgmoo0WJJqg2JQTusZVUALxOY5l3v+ieTg+9YpHSWBNeZ8kIuQUth2IQ4x4IyoDaRPbheeBDXDGFc1ExEb5faeTjdRpZdvAWFMPNhwaURnDfHWI+iclg0m7MI/z8JJmF5OZV9C8ogvpVwVCnPneJnTdW+m9vEfY9nIq1AETjqbzIT9C/TijRSnIP1sUzMlmLbxgAg8LHtP9QS1epmFeXXzfB7N+W7VeeS6bhD8/9gA6SOlticyCYR9shCQcHYpMuyd00ZFcWIFxfl96JhfeR2p7TSEj+DZT07UI+Z/n5mG0B+lV4rOkWPZRr3vdcubTCT5Rvgzloa/PjZe3eYT4EhT4XhyJWEzRB3KRFKee0z/zg4ntpyoGR0xvwIg2jWZ4TpVZfzOa4tc25BZD8eSVSFQIvyv9eKEjxKG9KM197oy389U4mYgyOsGYd8TYMoXM5WIRyBl2tmZ3yrT+fhyEtwl13klVV8havJVwc/trYqiutvP1YZXTt843gOV1L38VGkmnnbjMsUrF/QG9exgB",
+        "thinking": "",
+        "type": "thinking"
+      },
+      {
+        "text": "```python\nimport builtins\nimport inspect\nimport random\n\nimport pytest\n\nfrom codigo.alvo import top_k\n\n\ndef test_top_k_exemplo_basico_k3():\n    assert top_k([1, 5, 3, 9, 7], 3) == [9, 7, 5]\n\n\ndef test_top_k_k_igual_a_um_retorna_maior_elemento():\n    assert top_k([4, 2, 8, 6], 1) == [8]\n\n\ndef test_top_k_k_zero_retorna_lista_vazia():\n    assert top_k([3, 1, 2], 0) == []\n\n\ndef test_top_k_k_igual_ao_tamanho_retorna_lista_ordenada_decrescente():\n    assert top_k([3, 1, 4, 2], 4) == [4, 3, 2, 1]\n\n\ndef test_top_k_lista_com_um_elemento():\n    assert top_k([42], 1) == [42]\n\n\ndef test_top_k_com_numeros_negativos():\n    assert top_k([-5, -1, -10, -3], 2) == [-1, -3]\n\n\ndef test_top_k_com_negativos_e_positivos_misturados():\n    assert top_k([-2, 0, 7, -8, 3], 3) == [7, 3, 0]\n\n\ndef test_top_k_com_valores_duplicados_inclui_repeticoes():\n    assert top_k([5, 1, 5, 3, 5], 2) == [5, 5]\n\n\ndef test_top_k_duplicados_parcialmente_selecionados():\n    assert top_k([4, 4, 2, 9, 9, 1], 3) == [9, 9, 4]\n\n\ndef test_top_k_todos_elementos_iguais():\n    assert top_k([7, 7, 7, 7], 3) == [7, 7, 7]\n\n\ndef test_top_k_lista_ja_ordenada_crescente():\n    assert top_k([1, 2, 3, 4, 5, 6], 3) == [6, 5, 4]\n\n\ndef test_top_k_lista_ja_ordenada_decrescente():\n    assert top_k([10, 8, 6, 4, 2], 2) == [10, 8]\n\n\ndef test_top_k_retorna_lista():\n    resultado = top_k([3, 1, 2], 2)\n    assert isinstance(resultado, list)\n\n\ndef test_top_k_tamanho_do_resultado_igual_a_k():\n    resultado = top_k([9, 3, 5, 1, 7, 2], 4)\n    assert len(resultado) == 4\n\n\ndef test_top_k_resultado_em_ordem_decrescente():\n    resultado = top_k([12, 4, 19, 3, 8, 15, 1], 5)\n    for i in range(len(resultado) - 1):\n        assert resultado[i] >= resultado[i + 1]\n\n\ndef test_top_k_com_zeros():\n    assert top_k([0, 0, -1, 0], 2) == [0, 0]\n\n\ndef test_top_k_numeros_grandes():\n    assert top_k([10**9, 5, 10**12, -10**10], 2) == [10**12, 10**9]\n\n\ndef test_top_k_listas_aleatorias_comparado_com_esperado():\n    rng = random.Random(12345)\n    for _ in range(50):\n        tamanho = rng.randint(1, 30)\n        lst = [rng.randint(-100, 100) for _ in range(tamanho)]\n        k = rng.randint(0, tamanho)\n        esperado = sorted(lst, reverse=True)[:k]\n        assert top_k(list(lst), k) == esperado\n\n\ndef test_top_k_nao_usa_sorted(monkeypatch):\n    def sorted_proibido(*args, **kwargs):\n        raise AssertionError(\"Uso de sorted nao permitido\")\n\n    monkeypatch.setattr(builtins, \"sorted\", sorted_proibido)\n    assert top_k([3, 9, 1, 7], 2) == [9, 7]\n\n\ndef test_top_k_nao_usa_sort_nem_sorted_no_codigo_fonte():\n    try:\n        fonte = inspect.getsource(top_k)\n    except (OSError, TypeError):\n        pytest.skip(\"Codigo fonte indisponivel\")\n    assert \".sort(\" not in fonte\n    assert \"sorted(\" not in fonte\n```",
+        "type": "text"
+      }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 409,
+      "output_tokens": 1644,
+      "output_tokens_details": {
+        "thinking_tokens": 229
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

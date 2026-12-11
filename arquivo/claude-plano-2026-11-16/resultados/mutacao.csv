@@ -1,0 +1,4 @@
+exercicio,modelo,execucao,mutantes_total,mutantes_sobreviventes,mutation_score
+top_k_refactory,claude,run1,6,0,100.0
+top_k_refactory,claude,run2,6,0,100.0
+top_k_refactory,claude,run3,6,0,100.0

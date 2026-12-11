@@ -1,0 +1,123 @@
+{
+  "prompt": "Voce recebera o enunciado de um exercicio de programacao introdutoria em Python\ne a solucao de referencia do professor.\n\nGere uma suite de testes unitarios em pytest capaz de avaliar automaticamente\nsubmissoes de estudantes para esse exercicio.\n\nRegras obrigatorias:\n- Importe a funcao com: from codigo.alvo import <nome_da_funcao>\n- Use apenas pytest e a biblioteca padrao.\n- Cada teste deve ter nome descritivo comecando com test_.\n- Nao inclua explicacoes, apenas um bloco de codigo Python.\n\n### ENUNCIADO\nTask: Top-K\nWrite a function top_k that accepts a list of integers as the input and returns the greatest k number of values as a list, with its elements sorted in descending order. You may use any sorting algorithm you wish, but you are not allowed to use sort and sorted.\n\nAssinatura: `def top_k(lst, k)`\n\n\n### SOLUCAO DE REFERENCIA\n```python\ndef top_k(lst, k):\n    ls = []\n    for i in range(k):\n        ls.append(max(lst))\n        lst.remove(max(lst))\n    return ls\n\n```\n",
+  "comando": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "medium",
+    "--tools",
+    "",
+    "--system-prompt",
+    "You are Claude, an AI assistant made by Anthropic.",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--no-session-persistence",
+    "--output-format",
+    "json"
+  ],
+  "resposta": {
+    "duration_api_ms": 15106,
+    "stop_reason": "end_turn",
+    "session_id": "6fcb8d05-cc4b-422d-9821-0ae96fdf6341",
+    "total_cost_usd": 0.039442599999999994,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 311,
+      "cache_read_input_tokens": 633,
+      "output_tokens": 1841,
+      "output_tokens_details": {
+        "thinking_tokens": 271
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 311,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 1841,
+          "cache_read_input_tokens": 633,
+          "cache_creation_input_tokens": 311,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 311
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 1841,
+        "cacheReadInputTokens": 633,
+        "cacheCreationInputTokens": 311,
+        "webSearchRequests": 0,
+        "costUSD": 0.039442599999999994,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 271,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 311,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "```python\nimport ast\nimport inspect\nimport random\n\nimport pytest\n\nimport codigo.alvo as alvo_mod\nfrom codigo.alvo import top_k\n\n\ndef _esperado(lst, k):\n    copia = list(lst)\n    resultado = []\n    for _ in range(k):\n        m = max(copia)\n        resultado.append(m)\n        copia.remove(m)\n    return resultado\n\n\ndef test_exemplo_basico_retorna_tres_maiores():\n    assert top_k([1, 5, 3, 9, 2, 8], 3) == [9, 8, 5]\n\n\ndef test_retorno_e_lista():\n    resultado = top_k([4, 2, 7], 2)\n    assert isinstance(resultado, list)\n\n\ndef test_k_igual_a_um_retorna_maximo():\n    assert top_k([3, 10, 7, 1], 1) == [10]\n\n\ndef test_k_zero_retorna_lista_vazia():\n    assert top_k([3, 1, 2], 0) == []\n\n\ndef test_k_igual_ao_tamanho_retorna_lista_inteira_decrescente():\n    assert top_k([4, 1, 3, 2], 4) == [4, 3, 2, 1]\n\n\ndef test_lista_com_um_elemento():\n    assert top_k([42], 1) == [42]\n\n\ndef test_tamanho_do_resultado_igual_a_k():\n    lst = [5, 9, 1, 3, 7, 2, 8]\n    for k in range(len(lst) + 1):\n        assert len(top_k(list(lst), k)) == k\n\n\ndef test_valores_duplicados_sao_mantidos():\n    assert top_k([5, 5, 3, 5, 1], 3) == [5, 5, 5]\n\n\ndef test_duplicados_parcialmente_incluidos():\n    assert top_k([2, 7, 7, 4, 1], 3) == [7, 7, 4]\n\n\ndef test_todos_elementos_iguais():\n    assert top_k([3, 3, 3, 3], 2) == [3, 3]\n\n\ndef test_numeros_negativos():\n    assert top_k([-5, -1, -10, -3], 2) == [-1, -3]\n\n\ndef test_mistura_de_positivos_negativos_e_zero():\n    assert top_k([0, -2, 4, -7, 3, 1], 4) == [4, 3, 1, 0]\n\n\ndef test_lista_ja_ordenada_crescente():\n    assert top_k([1, 2, 3, 4, 5, 6], 3) == [6, 5, 4]\n\n\ndef test_lista_ja_ordenada_decrescente():\n    assert top_k([9, 8, 7, 6, 5], 2) == [9, 8]\n\n\ndef test_numeros_grandes():\n    assert top_k([10**9, 5, 10**12, -10**15, 7], 2) == [10**12, 10**9]\n\n\ndef test_resultado_em_ordem_decrescente():\n    lst = [12, 4, 19, 33, 1, 8, 25, 16]\n    resultado = top_k(list(lst), 5)\n    for i in range(len(resultado) - 1):\n        assert resultado[i] >= resultado[i + 1]\n\n\ndef test_listas_aleatorias_comparadas_com_esperado():\n    rng = random.Random(2024)\n    for _ in range(50):\n        n = rng.randint(1, 30)\n        lst = [rng.randint(-100, 100) for _ in range(n)]\n        k = rng.randint(0, n)\n        assert top_k(list(lst), k) == _esperado(lst, k)\n\n\ndef test_listas_aleatorias_com_muitos_duplicados():\n    rng = random.Random(7)\n    for _ in range(30):\n        n = rng.randint(1, 20)\n        lst = [rng.randint(0, 3) for _ in range(n)]\n        k = rng.randint(0, n)\n        assert top_k(list(lst), k) == _esperado(lst, k)\n\n\ndef test_nao_usa_sorted_nem_sort():\n    try:\n        fonte = inspect.getsource(alvo_mod)\n    except (OSError, TypeError):\n        pytest.skip(\"Codigo-fonte indisponivel\")\n    arvore = ast.parse(fonte)\n    for no in ast.walk(arvore):\n        if isinstance(no, ast.Call):\n            func = no.func\n            if isinstance(func, ast.Name) and func.id == \"sorted\":\n                pytest.fail(\"Uso proibido de sorted()\")\n            if isinstance(func, ast.Attribute) and func.attr == \"sort\":\n                pytest.fail(\"Uso proibido de .sort()\")\n        if isinstance(no, ast.Name) and no.id == \"sorted\":\n            pytest.fail(\"Referencia proibida a sorted\")\n```",
+    "ttft_ms": 3774,
+    "type": "result",
+    "duration_ms": 15370,
+    "uuid": "86391b21-ec32-49d8-893e-87a4199dfd33",
+    "ttft_stream_ms": 881,
+    "time_to_request_ms": 263,
+    "first_content_frame_ms": 881,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2026-11-19T11:14:25.983Z"
+  }
+}
